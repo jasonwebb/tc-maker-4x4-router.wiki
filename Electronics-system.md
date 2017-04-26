@@ -14,4 +14,9 @@
 
 ## Stepper driver board - unknown
 
+## Stepper motors
+
+* NEMA size?
+* Torque capacity (oz-in)?
+
 ## Endstops
