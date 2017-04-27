@@ -5,8 +5,8 @@
 * Hard drive space
 
 ## Login information
-* Username = tcmaker
-* Password = tcmaker
+* **Username:** tcmaker
+* **Password:** tcmaker
 
 ## Operating system
 * Ubuntu
@@ -16,6 +16,4 @@
 * LinuxCNC / EMC
   * Version?
   * How to open it?
-  * Basic guides for common operations - homing (X/Y/Z), setting Z height, jogging, etc.
-
-## 
+  * Guide of basic usage and important UI features
