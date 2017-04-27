@@ -18,6 +18,7 @@
   * Troubleshooting
 * Tubing
   * Source?
+  * Material?
   * Inner and outer diameters?
 * Coolant
   * Choice of windshield wiper fluid
