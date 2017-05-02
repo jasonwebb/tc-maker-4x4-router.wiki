@@ -26,6 +26,7 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
 * [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from docs/electronics
+* [Visit the "Mechanical" page to read about how the motors work with the kinematics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) [TODO]
 
 ---
 
@@ -40,7 +41,7 @@ Whereas it is the job of the 5i25 PCI card inside of the PC to generate these lo
 * DC chopper drive control of up to 4 unipolar steppers.
 * Accepts step/dir signals for direct control of motors.
 * Accepts 5, 6, or 8 wire stepper motors. 4 wire motors are not compatible.
-* Adjusts idle current to 50% when idle for 10 seconds (time delay is adjustable).
+* Adjusts current to 50% when idle for 10 seconds (time delay is adjustable).
 * On-board connectors for endstops come with built-in 10k pull-ups.
 
 ### Specifications
