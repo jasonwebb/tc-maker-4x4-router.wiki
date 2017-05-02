@@ -17,6 +17,8 @@
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
 * [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf)
 
+---
+
 ## Stepper driver board
 * **Make/model** = HobbyCNC PRO Rev1 Chopper Driver Board
 * Was case repurposed, or did it come with board?
@@ -25,16 +27,22 @@
 ### Additional links
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf)
 
+---
+
 ## MESA 7i76 - step/dir and I/O daughtercard
 <a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"></a>
 
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/mesa-5i25-manual.pdf)
 
+---
+
 ## MESA 5i25 - FPGA PCI card
 <a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"></a>
 
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=55)
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/mesa-7i76-manual.pdf)
+
+---
 
 ## Endstops
