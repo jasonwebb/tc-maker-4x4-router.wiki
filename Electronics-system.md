@@ -1,3 +1,9 @@
+<p align="center">
+  <em>Quick links</em><br>
+  <a href="#stepper-motors">Stepper motors</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 board</a> - <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#endstops">Endstops</a>
+</p>
+
+
 {high level schematic of electronics sub-systems and their relationships}
 
 ## Stepper motors
@@ -23,10 +29,14 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 
 ---
 
-## Stepper driver board
-* **Make/model** = HobbyCNC PRO Rev1 Chopper Driver Board
-* Was case repurposed, or did it come with board?
+## Stepper motor driver board
+* **Make/model** = HobbyCNC PRO Rev1 Chopper Driver Board (no longer manufactured)
 * Any non-standard customization or hacking?
+
+### Enclosure
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Pactec%20DM-4%20enclosure.jpg"><img width="150" height="89" align="right" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Pactec%20DM-4%20enclosure.jpg"></a>
+
+The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pactecenclosures.com/product-detail.php?productid=75&seriesid=46&classid=26) with a custom design handcut into the [front](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20driver%20case%20-%20panel%20design%20-%20front.jpg) and [back](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20driver%20case%20-%20panel%20design%20-%20back.jpg) panels. These designs are available in the __media/electronics__ folder of the repo.
 
 ### Additional links
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf)
