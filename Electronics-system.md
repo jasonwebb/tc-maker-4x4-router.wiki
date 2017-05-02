@@ -44,9 +44,9 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 
 ---
 
-<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"></a>
-
 ## MESA 7i76 - step/dir and I/O daughtercard
+
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"></a>
 
 ### Features
 * Supports up to 5 stepper motors.
@@ -60,9 +60,9 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 
 ---
 
-<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"></a>
-
 ## MESA 5i25 - FPGA PCI card
+
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"></a>
 
 ### Features
 * Provides 34 I/O pins (17 per connector)
@@ -81,3 +81,18 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 ---
 
 ## Endstops
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MIcroswitch.jpg"><img align="right" width="200" height="157" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MIcroswitch.jpg"></a>
+
+Endstops are mechanical switches that are rigidly mounted at the extreme ends of all linear motion rails such that the control hardware and software can accurately sense when it needs to stop, even if the current command is telling it to continue. This is necessary for the safe operation of the machine, especially with new users, large designs and/or high speeds.
+
+Endstops are also enable us to absolutely "home" the machine, which makes sure that the physical position of the machine in space matches the position that the host software believes it to be at. 
+
+* **X axis** uses two endstops - one for min and one for max.
+* **Y axis** uses four endstops - two per side for both min and max. Both of the min endstops are wired up in series such that the control board (MESA 7i76) only sees a change in signal when _both_ of the switches are actuated, thus indicating that both ends of the gantry are moving in sync. The max endstops are wired up the same way.
+* **Z axis** uses one endstop for the min position only. 
+
+### Wiring
+[TODO - Describe how switches are wired (NC or NO)]
+
+### Useful links
+* {link to Mechanical wiki page section about endstops}
