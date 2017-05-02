@@ -1,14 +1,30 @@
 {high level schematic of electronics sub-systems and their relationships}
 
 ## Stepper motors
-* NEMA size?
-* Torque capacity (oz-in)?
+
+### Specifications
+* **Model** = 23-305-DS8A
+* **Size** = NEMA 23
+* **Torque rating**
+  * 305 oz-in unipolar
+  * 425 oz-in bipolar
+* **Voltage** = 4.2V
+* **Steps per revolution** = 200
+* **Shaft diameter** = 1/4"
+
+### Additional links
+* [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
+* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf)
 
 ## Stepper driver board
 * Make/model?
 * Manual?
 * Was case repurposed, or did it come with board?
 * Any non-standard customization or hacking?
+
+### Additional links
+* Sourced from HobbyCNC, though this model is no longer sold
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf)
 
 ## MESA 7i76 - step/dir and I/O daughtercard
 <a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"></a>
