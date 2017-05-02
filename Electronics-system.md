@@ -56,7 +56,7 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/mesa-5i25-manual.pdf) from /docs/electronics
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from /docs/electronics
 
 ---
 
@@ -75,7 +75,7 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=55)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/mesa-7i76-manual.pdf) from /docs/electronics
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%205i25%20manual.pdf) from /docs/electronics
 * [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronics/MESA%205i25%20-%20support%20software.zip) from /software/electronics
 
 ---
