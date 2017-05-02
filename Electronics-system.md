@@ -25,17 +25,17 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
-* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from docs/electronics
+* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from /docs/electronics
 * [Visit the "Mechanical" page to read about how the motors work with the kinematics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) [TODO]
 
 ---
 
 ## Stepper motor driver board
-To efficiently control and provide power for the stepper motors, the machine uses a **HobbyCNC PRO Rev1 Chopper Driver Board**. This board takes as inputs two logic-level (5V) signals per motor - one to tell the appropriate motor driver to "**step**", and one to tell it what direction ("**dir**") to step in. 
+To efficiently control and provide power for the stepper motors, the machine uses a **HobbyCNC PRO Rev1 Chopper Driver Board**. This board takes as inputs two logic-level (5V) signals per motor - one to tell the appropriate motor driver to "**step**", and one to tell it what direction ("**dir**") to step in (clockwise or counter-clockwise). 
 
 Whereas it is the job of the 5i25 PCI card inside of the PC to generate these low voltage signals, and the 7i76 daughtercard's job to distribute and pass along these signals, it is the job of the chopper driver board to translate these signals into high voltage, high current signals to turn the motors.
 
-(no longer manufactured)
+> **NOTE:** The Rev1 version of this board is no longer being manufactured, and documentation is scarce. Be prepared to do some sleuthing if you need additional insight beyond what is provided here!
 
 ### Features
 * DC chopper drive control of up to 4 unipolar steppers.
@@ -62,7 +62,8 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 ---
 
 ## MESA 7i76 - step/dir and I/O daughtercard
-
+The MESA 7i76 is designed to be a breakout board for the MESA 5i25 (and similar) PCI card, essentially allowing for easy access to the pins of the DB25 parallel port. 
+ 
 <a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"></a>
 
 ### Features
