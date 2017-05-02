@@ -25,13 +25,29 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
-* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf)
+* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from docs/electronics
 
 ---
 
 ## Stepper motor driver board
-* **Make/model** = HobbyCNC PRO Rev1 Chopper Driver Board (no longer manufactured)
-* Any non-standard customization or hacking?
+To efficiently control and provide power for the stepper motors, the machine uses a **HobbyCNC PRO Rev1 Chopper Driver Board**. This board takes as inputs two logic-level (5V) signals per motor - one to tell the appropriate motor driver to "**step**", and one to tell it what direction ("**dir**") to step in. 
+
+Whereas it is the job of the 5i25 PCI card inside of the PC to generate these low voltage signals, and the 7i76 daughtercard's job to distribute and pass along these signals, it is the job of the chopper driver board to translate these signals into high voltage, high current signals to turn the motors.
+
+(no longer manufactured)
+
+### Features
+* DC chopper drive control of up to 4 unipolar steppers.
+* Accepts step/dir signals for direct control of motors.
+* Accepts 5, 6, or 8 wire stepper motors. 4 wire motors are not compatible.
+* Adjusts idle current to 50% when idle for 10 seconds (time delay is adjustable).
+* On-board connectors for endstops come with built-in 10k pull-ups.
+
+### Specifications
+* **Current ratings** (individually adjustable)
+  * Maximum = 3.0A per phase
+  * Minimum = 500mA per phase
+* **Microstepping** = 1/1, 1/2, 1/4, 1/8, and 1/16
 
 ### Useful links
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf) from /docs/electronics
