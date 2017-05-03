@@ -93,7 +93,7 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
 * [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from /docs/electronics
-* [Visit the "Mechanical" page to read about how the motors work with the kinematics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) [TODO]
+* Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how the motors work with the kinematics system
 
 ---
 
@@ -112,4 +112,4 @@ Endstops also enable us to "home" the machine, which makes sure that the physica
 [TODO - Describe how switches are wired (NC or NO)]
 
 ### Useful links
-* {link to Mechanical wiki page section about endstops}
+* Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how and where the endstops are mounted
