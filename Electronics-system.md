@@ -30,11 +30,20 @@
 
 The MESA 7i76 is designed to be a breakout board for the MESA 5i25 (and similar) PCI card, essentially allowing for easy access to the pins of the DB25 parallel port. 
 
+Nearly all of the DB25's pins are broken out directly to screw terminals for easy access to step/dir signals for all motors, as well as spindle encoder inputs. All other screw terminals connect to an additional microcontroller on the 7i76 whose purpose is to handle additional I/O and pass along data to the 5i25 via the DB25's Smart Serial interface.
+
 ### Features
 * Supports up to 5 stepper motors.
 * Isolated analog spindle control, with a spindle encoder interface.
 * Supports up to 48 isolated general I/O pins for use with limit switches, control panel inputs, coolant control, and tool changer control outputs.
 * On-board RS-422 interface available for additional expansion for a serial I/O daughtercard.
+
+### Overview of connectors
+* **TB1** is for supplying the board with external power. See page 10 of the manual for details.
+* **TB2** provides access to step/dir signals for 4 motors, with +5V and GND for each. See page 5 of the manual for details.
+* **TB3** provides access to step/dir signals for the 5th motor, along with spindle encoder inputs and an RS-422 serial interface for expansion. See page 6 of the manual for details.
+* **TB4** provides access to isolated analog output and control signals for the spindle. See page 7 of the manual for details.
+* **TB5** and **TB6** provide access to a total of 48 general purpose I/O pins for use with endstops, relays, lighting and more. See page 8 of the manual for details.
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
