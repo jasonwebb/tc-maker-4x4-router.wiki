@@ -1,32 +1,44 @@
 <p align="center">
   <em>Quick links</em><br>
-  <a href="#stepper-motors">Stepper motors</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 board</a> - <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#endstops">Endstops</a>
+  <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 breakout</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a> - <a href="#stepper-motors">Stepper motors</a> - <a href="#endstops">Endstops</a>
 </p>
 
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Electronics%20system%20overview.png"><img align="center" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Electronics%20system%20overview.png"></a>
 
-{high level schematic of electronics sub-systems and their relationships}
+## MESA 5i25 - FPGA PCI card
 
-## Stepper motors
-<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"></a>
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%205i25%20PCI%20card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%205i25%20PCI%20card.png"></a>
 
-A total of of four identical stepper motors are used to move various parts of the machine around. These NEMA 23 motors are the most powerful ones offered by HobbyCNC, and should be more than capable of providing the power needed to cut through some fairly tough materials.
-
-Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis shares two motors for more even movement of the gantry (so long as the rails and gantry are perfectly parallel). 
-
-### Specifications
-* **Model** = 23-305-DS8A
-* **Size** = NEMA 23
-* **Torque rating**
-  * 305 oz-in unipolar
-  * 425 oz-in bipolar
-* **Voltage** = 4.2V
-* **Steps per revolution** = 200
-* **Shaft diameter** = 1/4"
+### Features
+* Provides 34 I/O pins (17 per connector)
+* All I/O pins are 5V tolerant, with pull-up resistors
+* Includes firmware modules such as:
+  * Hardware step generation
+  * Quadrature encoder counting
+  * PWM generation
+  * Digital I/O
 
 ### Useful links
-* [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
-* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from /docs/electronics
-* [Visit the "Mechanical" page to read about how the motors work with the kinematics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) [TODO]
+* [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=55)
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%205i25%20manual.pdf) from /docs/electronics
+* [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronics/MESA%205i25%20-%20support%20software.zip) from /software/electronics
+
+---
+
+## MESA 7i76 - step/dir and I/O daughtercard
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%207i76%20daughtercard.png"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%207i76%20daughtercard.png"></a>
+
+The MESA 7i76 is designed to be a breakout board for the MESA 5i25 (and similar) PCI card, essentially allowing for easy access to the pins of the DB25 parallel port. 
+
+### Features
+* Supports up to 5 stepper motors.
+* Isolated analog spindle control, with a spindle encoder interface.
+* Supports up to 48 isolated general I/O pins for use with limit switches, control panel inputs, coolant control, and tool changer control outputs.
+* On-board RS-422 interface available for additional expansion for a serial I/O daughtercard.
+
+### Useful links
+* [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from /docs/electronics
 
 ---
 
@@ -38,7 +50,7 @@ Whereas it is the job of the 5i25 PCI card inside of the PC to generate these lo
 > **NOTE:** The Rev1 version of this board is no longer being manufactured, and documentation is scarce. Be prepared to do some sleuthing if you need additional insight beyond what is provided here!
 
 ### Features
-* DC chopper drive control of up to 4 unipolar steppers.
+* [DC chopper drive](https://en.wikipedia.org/wiki/Chopper_(electronics)) control of up to 4 unipolar steppers.
 * Accepts step/dir signals for direct control of motors.
 * Accepts 5, 6, or 8 wire stepper motors. 4 wire motors are not compatible.
 * Adjusts current to 50% when idle for 10 seconds (time delay is adjustable).
@@ -61,40 +73,27 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 
 ---
 
-## MESA 7i76 - step/dir and I/O daughtercard
-The MESA 7i76 is designed to be a breakout board for the MESA 5i25 (and similar) PCI card, essentially allowing for easy access to the pins of the DB25 parallel port. 
- 
-<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-7i76-daughtercard.jpg"></a>
+## Stepper motors
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"></a>
 
-### Features
-* Supports up to 5 stepper motors.
-* Isolated analog spindle control, with a spindle encoder interface.
-* Supports up to 48 isolated general I/O pins for use with limit switches, control panel inputs, coolant control, and tool changer control outputs.
-* On-board RS-422 interface available for additional expansion for a serial I/O daughtercard.
+A total of of four identical stepper motors are used to move various parts of the machine around. These NEMA 23 motors are the most powerful ones offered by HobbyCNC, and should be more than capable of providing the power needed to cut through some fairly tough materials.
 
-### Useful links
-* [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from /docs/electronics
+Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis shares two motors for more even movement of the gantry (so long as the rails and gantry are perfectly parallel). 
 
----
-
-## MESA 5i25 - FPGA PCI card
-
-<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/mesa-5i25-pci-card.png"></a>
-
-### Features
-* Provides 34 I/O pins (17 per connector)
-* All I/O pins are 5V tolerant, with pull-up resistors
-* Includes firmware modules such as:
-  * Hardware step generation
-  * Quadrature encoder counting
-  * PWM generation
-  * Digital I/O
+### Specifications
+* **Model** = 23-305-DS8A
+* **Size** = NEMA 23
+* **Torque rating**
+  * 305 oz-in unipolar
+  * 425 oz-in bipolar
+* **Voltage** = 4.2V
+* **Steps per revolution** = 200
+* **Shaft diameter** = 1/4"
 
 ### Useful links
-* [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=55)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%205i25%20manual.pdf) from /docs/electronics
-* [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronics/MESA%205i25%20-%20support%20software.zip) from /software/electronics
+* [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
+* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from /docs/electronics
+* [Visit the "Mechanical" page to read about how the motors work with the kinematics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) [TODO]
 
 ---
 
