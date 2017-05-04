@@ -9,6 +9,8 @@
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MESA%205i25%20PCI%20card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%205i25%20PCI%20card.png"></a>
 
+The MESA 5i25 is a high-performance expansion card inside of the host machine PC that is specially designed to provide the computing power needed to efficiently and quickly calculate the complex, coordinated movement trajectories (including acceleration profiles, look-ahead planning, and more) of all of the motors. These trajectories are chopped up into very fast "step" and "dir" signals for each motor, which are all output in real-time through the 5i25's DB25 parallel port.
+
 ### Features
 * Provides 34 I/O pins (17 per connector)
 * All I/O pins are 5V tolerant, with pull-up resistors
@@ -26,9 +28,10 @@
 ---
 
 ## MESA 7i76 - step/dir and I/O daughtercard
+
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MESA%207i76%20daughtercard.png"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%207i76%20daughtercard.png"></a>
 
-The MESA 7i76 is designed to be a breakout board for the MESA 5i25 (and similar) PCI card, essentially allowing for easy access to the pins of the DB25 parallel port. 
+The MESA 7i76 is designed to be a kind of breakout board for the MESA 5i25 (or similar) PCI card, essentially allowing for easier access to the pins its DB25 parallel port. 
 
 Nearly all of the DB25's pins are broken out directly to screw terminals for easy access to step/dir signals for all motors, as well as spindle encoder inputs. All other screw terminals connect to an additional microcontroller on the 7i76 whose purpose is to handle additional I/O and pass along data to the 5i25 via the DB25's Smart Serial interface.
 
