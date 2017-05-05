@@ -9,7 +9,7 @@
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MESA%205i25%20PCI%20card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%205i25%20PCI%20card.png"></a>
 
-The MESA 5i25 is a high-performance expansion card inside of the host machine PC that is specially designed to provide the computing power needed to efficiently and quickly calculate the complex, coordinated movement trajectories (including acceleration profiles, look-ahead planning, and more) of all of the motors. These trajectories are chopped up into very fast "step" and "dir" signals for each motor, which are all output in real-time through the 5i25's DB25 parallel port.
+The MESA 5i25 is a high-performance expansion card inside of the host machine PC that is specially designed to provide the computing power needed to efficiently and quickly calculate the complex coordinated movement trajectories (including acceleration profiles, look-ahead planning, and more) of all of the motors. These trajectories are chopped up into very fast "step" and "dir" signals for each motor, which are all output in real-time through the 5i25's DB25 parallel port.
 
 ### Features
 * Provides 34 I/O pins (17 per connector)
