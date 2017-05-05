@@ -12,6 +12,7 @@
 The MESA 5i25 is a high-performance expansion card inside of the host machine PC that is specially designed to provide the computing power needed to efficiently and quickly calculate the complex coordinated movement trajectories (including acceleration profiles, look-ahead planning, and more) of all of the motors. These trajectories are chopped up into very fast "step" and "dir" signals for each motor, which are all output in real-time through the 5i25's DB25 parallel port.
 
 ### Features
+* Supports up to 5 channels of step/dir outputs
 * Provides 34 I/O pins (17 per connector)
 * All I/O pins are 5V tolerant, with pull-up resistors
 * Includes firmware modules such as:
