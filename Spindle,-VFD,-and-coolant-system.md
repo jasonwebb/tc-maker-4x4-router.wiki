@@ -1,12 +1,17 @@
 ## Spindle
+
+### Specifications
+* **Power rating** (kW) = 2.2kW
+* **Collet size** = ER20
+* **Max speed** (RPMs) = 24,000 RPM
+
+### Useful links
 * Source?
 * Manual or datasheet?
-* Make/model?
-* Power rating (kW / HP)?
-* Chuck size?
-* Max speed (RPMs)?
 
 ## VFD
+
+### Useful links
 * Source?
 * Manual?
 * Basic guide to operation
