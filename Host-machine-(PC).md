@@ -1,4 +1,10 @@
-## PC specifications
+<p align="center">
+  <em>Quick links</em><br>
+  <a href="#hardware-specifications">Hardware specifications</a> - <a href="#login-information">Login information</a> - <a href="#operating-system">Operating system</a> - <a href="#host-software">Software</a>
+</p>
+
+## Hardware specifications
+* **Make/model** = Dell ???
 * **RAM** = 2GB
 * **CPU** = Intel Core i5-3470 @ 3.20 GHz
 * **GPU** = Intel HD Graphics 2500 (integrated with CPU)
@@ -12,7 +18,6 @@
 * Debian 7.9 "Wheezy"
 
 ## Host software
-* LinuxCNC / EMC 2.7.8
-  * Version?
-  * How to open it?
-  * Guide of basic usage and important UI features
+The primary application used to interact with the CNC machine itself is called **LinuxCNC**, and is used for everything from parsing and simulating G-code to communicating directly with the machine via the 5i25 expansion card.
+
+LinuxCNC is complex and somewhat difficult to learn, so more thorough documentation is being made available on the dedicated [Software page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Software).
