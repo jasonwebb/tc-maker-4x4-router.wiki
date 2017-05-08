@@ -1,15 +1,18 @@
+<p align="center">
+  <em>Quick links</em><br>
+  <a href="#spindle">Spindle</a> - <a href="#vfd">VFD</a> - <a href="#coolant-system">Coolant system</a>
+</p>
+
 ## Spindle
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Chinese%202.2kW%20spindle.jpg"><img align="right" width="200" height="200" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Chinese%202.2kW%20spindle.jpg"></a>
 
 ### Specifications
-* **Power rating** (kW) = 2.2kW
+* **Power rating** (kW) = 2.2 kW
 * **Collet size** = ER20
 * **Max speed** (RPMs) = 24,000 RPM
 
-### Useful links
-* Source?
-* Manual or datasheet?
+---
 
 ## VFD
 
@@ -24,10 +27,9 @@
 * **Output frequency range** = Up to 400 kHz
 
 ### Useful links
-* Source?
-* Manual?
-* Basic guide to operation
-* Troubleshooting based on symptoms
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/spindle-and-coolant-system/Huanyang%20HY02D223B%20VFD%20manual.pdf) from /docs/spindle-and-coolant-system/
+
+---
 
 ## Coolant system
 
