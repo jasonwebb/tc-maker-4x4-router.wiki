@@ -23,8 +23,8 @@ The MESA 5i25 is a high-performance expansion card inside of the host machine PC
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=55)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%205i25%20manual.pdf) from /docs/electronics
-* [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronics/MESA%205i25%20-%20support%20software.zip) from /software/electronics
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%205i25%20manual.pdf) from _/docs/electronics_
+* [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronics/MESA%205i25%20-%20support%20software.zip) from _/software/electronics_
 
 ---
 
@@ -51,7 +51,7 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from /docs/electronics
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from _/docs/electronics_
 
 ---
 
@@ -76,7 +76,7 @@ Whereas it is the job of the 5i25 PCI card inside of the PC to generate these lo
 * **Microstepping** = 1/1, 1/2, 1/4, 1/8, and 1/16
 
 ### Useful links
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf) from /docs/electronics
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf) from _/docs/electronics_
 
 ### Enclosure
 
@@ -105,7 +105,7 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
-* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from /docs/electronics
+* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from _/docs/electronics_
 * Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how the motors work with the kinematics system
 
 ---
