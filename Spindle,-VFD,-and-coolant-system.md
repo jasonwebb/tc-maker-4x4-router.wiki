@@ -7,10 +7,17 @@
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Chinese%202.2kW%20spindle.jpg"><img align="right" width="200" height="200" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Chinese%202.2kW%20spindle.jpg"></a>
 
+The spindle is the beefy rotary tool we use to cut through materials. It uses a special type of tool called an **end mill**, which, despite appearances, is technically _not_ a drill bit. Drill bits are sharpened in a way that allows them to cut through material vertically, while end mills are made to cut better horizontally. It's very common to still call end mills "bits" during conversations, but the distinction is very important.
+
+> **WARNING:** Do not use ordinary drill bits with the spindle! Best case scenario is you break your bit. Worst case scenario is you break our lovely (expensive) spindle.
+
+Our spindle came to us from China with no branding or model number, which is typical of these generic low-cost CNC bundles. Luckily, these spindles are widely used and surprisingly high regarded within the hobbyist CNC community, which means there is a good amount of informal documentation in the form of blog posts and forum threads out there. While we may not have an explicit manual with all of the specifications we'd like, a quick Google search for "2.2kw chinese spindle" should yield helpful results for whatever you'd like to know.
+
 ### Specifications
 * **Power rating** (kW) = 2.2 kW
 * **Collet size** = ER20
 * **Max speed** (RPMs) = 24,000 RPM
+* **Type of cooling** = Liquid
 
 ---
 
