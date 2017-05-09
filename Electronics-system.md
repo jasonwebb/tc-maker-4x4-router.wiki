@@ -56,7 +56,7 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 ---
 
 ## Stepper motor driver board
-To efficiently control and provide power for the stepper motors, the machine uses a **HobbyCNC PRO Rev1 Chopper Driver Board**. This board takes as inputs two logic-level (5V) signals per motor - one to tell the appropriate motor driver to "**step**", and one to tell it what direction ("**dir**") to step in (clockwise or counter-clockwise). 
+The machine uses a **HobbyCNC PRO Rev1 Chopper Driver Board** to efficiently control the stepper motors. This board takes as inputs two logic-level (5V) signals per motor - one to tell the appropriate motor driver to "**step**", and one to tell it what direction ("**dir**") to step in (clockwise or counter-clockwise). 
 
 Whereas it is the job of the 5i25 PCI card inside of the PC to generate these low voltage signals, and the 7i76 daughtercard's job to distribute and pass along these signals, it is the job of the chopper driver board to translate these signals into high voltage, high current signals to turn the motors.
 
