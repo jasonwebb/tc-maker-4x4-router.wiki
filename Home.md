@@ -1,6 +1,17 @@
-What would you like to see?
+## Machine overview
 
-## Sections
+* **Bed size** (X/Y)
+* **Height** (Z)
+* **Spindle rating** = 2.2 kW
+* **Max spindle speed** = 24,000 RPM
+* **Max travel speed** (non-cutting)
+* **Host software** = LinuxCNC 2.7.8 running on Debian
+* **Electronics platform** = MESA 5i25 + 7i76, with HobbyCNC Chopper Driver (rev1)
+* **Stepper motor size** = NEMA 23
+* **Dual Y axis motors** = yes
+
+
+## Wiki sections
 | Section | Topics covered |
 |--- |--- |
 | [Electronics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system) | Controller board, breakout board(s), stepper motors, endstops, cabling/wiring schemas, interconnects, and more. |
