@@ -3,6 +3,8 @@
   <a href="#spindle">Spindle</a> - <a href="#vfd">VFD</a> - <a href="#coolant-system">Coolant system</a>
 </p>
 
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Amazon%20bundle%20product%20photo.jpg"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Amazon%20bundle%20product%20photo.jpg"></a>
+
 ## Spindle
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Chinese%202.2kW%20spindle.jpg"><img align="right" width="200" height="200" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Chinese%202.2kW%20spindle.jpg"></a>
