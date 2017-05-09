@@ -30,6 +30,8 @@ Our spindle came to us from China with no branding or model number, which is typ
 
 The VFD, or <a href="https://en.wikipedia.org/wiki/Variable-frequency_drive" target="_blank">variable-frequency drive</a>, is the device that directly controls the spindle and allows for variable control of its speed. It does this by manipulating the frequency of the AC signal that is used to power the spindle. Whereas we are normally used to seeing about 60 Hz in ordinary wall power, this device is able to wiggle the AC signal at anywhere between 0 and 400 Hz, corresponding to lower or higher RPMs in the spindle.
 
+This frequency can be controlled manually via the physical interface of the device, or electronically via an analog signal connected to one of its terminals.
+
 ### Specifications
 * **Make/model** = Huanyang HY02D223B
 * **Input voltage** = Single and three phase 220V
@@ -37,6 +39,11 @@ The VFD, or <a href="https://en.wikipedia.org/wiki/Variable-frequency_drive" tar
 * **Inverter capacity** = 4.4 kVA
 * **Output current** = 11 A
 * **Output frequency range** = Up to 400 kHz
+
+### Implementation notes
+1. We are currently supplying the VFD with **240V, two phase power** via a twist-to-lock socket and plug.
+2. We are currently controlling spindle speed by connecting the **???** terminal to the **???** pin of the <a href="https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-7i76---stepdir-and-io-daughtercard">7i76</a>, which LinuxCNC sends an analog **[voltage|current?]** through by way of the <a href="https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-5i25---fpga-pci-card">5i25</a>.
+3. [TODO: Upload images or diagram of U,V,W, etc wiring]
 
 ### Useful links
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/spindle-and-coolant-system/Huanyang%20HY02D223B%20VFD%20manual.pdf) from /docs/spindle-and-coolant-system/
@@ -47,13 +54,16 @@ The VFD, or <a href="https://en.wikipedia.org/wiki/Variable-frequency_drive" tar
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Ding%20Sheng%20DS-3500%20pump.jpg"><img align="right" width="200" height="177" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Ding%20Sheng%20DS-3500%20pump.jpg"></a>
 
-* Pump
-  * Source?
-  * Troubleshooting
-* Tubing
-  * Source?
-  * Material?
-  * Inner and outer diameters?
-* Coolant
-  * Choice of windshield wiper fluid
-  * Other options (pros and cons)
+### Pump
+* **Make/model** = Ding Sheng DS-3500
+* **Flow rating** (gph) = 800 gph, or 3000 lph
+* **Maximum height** = 3.5m, or 11.5ft
+* **Power requirements** = 220V, 75W
+
+### Tubing
+* Material?
+* Inner and outer diameters?
+
+### Coolant
+* Choice of windshield wiper fluid
+* Other options (pros and cons)
