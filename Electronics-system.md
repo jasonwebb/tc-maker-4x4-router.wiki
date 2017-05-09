@@ -3,7 +3,7 @@
   <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 breakout</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a> - <a href="#stepper-motors">Stepper motors</a> - <a href="#endstops">Endstops</a>
 </p>
 
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Electronics%20system%20overview.png"><img align="center" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Electronics%20system%20overview.png"></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"><img align="center" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"></a>
 
 ## MESA 5i25 - FPGA PCI card
 
