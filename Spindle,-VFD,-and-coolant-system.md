@@ -20,12 +20,15 @@ Our spindle came to us from China with no branding or model number, which is typ
 * **Collet size** = ER20
 * **Max speed** (RPMs) = 24,000 RPM
 * **Type of cooling** = Liquid
+* **Runout** = Less than 0.001mm (<a href="https://en.wikipedia.org/wiki/Run-out" target="_blank">what is runout?</a>)
 
 ---
 
 ## VFD
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Huanyang%20HY02D223B%20VFD.jpg"><img align="right" width="200" height="200" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Huanyang%20HY02D223B%20VFD.jpg"></a>
+
+The VFD, or <a href="https://en.wikipedia.org/wiki/Variable-frequency_drive" target="_blank">variable-frequency drive</a>, is the device that directly controls the spindle and allows for variable control of its speed. It does this by manipulating the frequency of the AC signal that is used to power the spindle. Whereas we are normally used to seeing about 60 Hz in ordinary wall power, this device is able to wiggle the AC signal at anywhere between 0 and 400 Hz, corresponding to lower or higher RPMs in the spindle.
 
 ### Specifications
 * **Make/model** = Huanyang HY02D223B
