@@ -118,7 +118,8 @@ Endstops are mechanical switches that are rigidly mounted at the extreme ends of
 Endstops also enable us to "home" the machine, which makes sure that the physical position of the machine in space matches the position that the host software believes it to be at. 
 
 * **X axis** uses two endstops - one for min and one for max.
-* **Y axis** uses four endstops - two per side for both min and max. Both of the min endstops are wired up in series such that the control board (MESA 7i76) only sees a change in signal when _both_ of the switches are actuated, thus indicating that both ends of the gantry are moving in sync. The max endstops are wired up the same way.
+* **Y axis** uses four endstops - two per side for both min and max. 
+  * Both of the min endstops are wired up in series such that the control board (MESA 7i76) only sees a change in signal when _both_ of the switches are actuated, thus indicating that both ends of the gantry are moving in sync. The max endstops are wired up the same way.
 * **Z axis** uses one endstop for the min position only.
 
 ### Wiring
