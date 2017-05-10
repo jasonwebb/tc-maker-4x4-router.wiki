@@ -49,6 +49,14 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 * **TB4** provides access to isolated analog output and control signals for the spindle. See page 7 of the manual for details.
 * **TB5** and **TB6** provide access to a total of 48 general purpose I/O pins for use with endstops, relays, lighting and more. See page 8 of the manual for details.
 
+### Implementation notes
+[TODO create a diagram of 7i76 with pins we are using]
+
+1. [TODO power supply rating and input pins]
+2. [TODO endstop pin mapping]
+3. [TODO spindle pin mapping]
+4. [TODO AC relays and other I/O pins]
+
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from _/docs/electronics_
