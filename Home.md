@@ -9,7 +9,7 @@
 | **Max travel speed** (non-cutting) | |
 | **[Host software](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Software)** | LinuxCNC 2.7.8 running on Debian 7.9 |
 | **[Electronics platform](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system)** | MESA [5i25](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-5i25---fpga-pci-card) + [7i76](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-7i76---stepdir-and-io-daughtercard), with [HobbyCNC Chopper Driver (rev1)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#stepper-motor-driver-board) |
-| **[Stepper motors](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#stepper-motors)** | NEMA 23 with 425 oz-in of torque |
+| **[Stepper motors](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#stepper-motors)** | NEMA 23 with 305 oz-in of torque |
 | **Dual Y axis motors** | Yes |
 
 
