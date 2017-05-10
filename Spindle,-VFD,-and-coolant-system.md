@@ -53,6 +53,9 @@ This frequency can be controlled manually via the physical interface of the devi
 ---
 
 ## Coolant system
+Cutting through material generates a lot of heat in the spindle, as does the sheer electrical power needed to keep it spinning under load, so we need to continuously pump liquid through it to transport the heat away. To do this we have a coolant pump sitting in 5 gallon bucket filled with windshield wiper fluid
+
+> **WARNING:** Do not use the spindle to cut any material until you've turned on the coolant pump and made sure its working! You wouldn't want our fancy, expensive spindle to melt and/or start a fire!
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Ding%20Sheng%20DS-3500%20pump.jpg"><img align="right" width="200" height="177" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Ding%20Sheng%20DS-3500%20pump.jpg"></a>
 
@@ -67,5 +70,10 @@ This frequency can be controlled manually via the physical interface of the devi
 * Inner and outer diameters?
 
 ### Coolant
-* Choice of windshield wiper fluid
-* Other options (pros and cons)
+We use **windshield wiper fluid** as the coolant for it's antibacterial properties, low cost, ubiquity, and coloring. 
+
+Plain old water can easily harbor bacteria that grow over time, which is certainly not something you want to have happening inside of an expensive spindle. Tap water also contains lots of minerals, which can build up and potentially corrode internal components. 
+
+Windshield wiper is also relatively cheap and available just about anywhere, so no one needs any special knowledge to keep it topped off.
+
+Finally, it's blue color makes spotting leaks and flow super easy. It's like our machine has blue blood that we can see flowing when its working!
