@@ -1,14 +1,16 @@
 ## Machine overview
 
-* **Bed size** (X/Y)
-* **Height** (Z)
-* **Spindle rating** = 2.2 kW
-* **Max spindle speed** = 24,000 RPM
-* **Max travel speed** (non-cutting)
-* **Host software** = LinuxCNC 2.7.8 running on Debian
-* **Electronics platform** = MESA 5i25 + 7i76, with HobbyCNC Chopper Driver (rev1)
-* **Stepper motor size** = NEMA 23
-* **Dual Y axis motors** = yes
+| Specification | Value |
+|---            |---    |
+| **Bed size** (X/Y) | |
+| **Height** (Z) | |
+| **[Spindle rating](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#spindle)** | 2.2 kW |
+| **[Max spindle speed](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#spindle)** | 24,000 RPM |
+| **Max travel speed** (non-cutting) | |
+| **[Host software](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Software)** | LinuxCNC 2.7.8 running on Debian 7.9 |
+| **[Electronics platform](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system)** | MESA [5i25](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-5i25---fpga-pci-card) + [7i76](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-7i76---stepdir-and-io-daughtercard), with [HobbyCNC Chopper Driver (rev1)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#stepper-motor-driver-board) |
+| **[Stepper motors](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#stepper-motors)** | NEMA 23 with 425 oz-in of torque |
+| **Dual Y axis motors** | Yes |
 
 
 ## Wiki sections
