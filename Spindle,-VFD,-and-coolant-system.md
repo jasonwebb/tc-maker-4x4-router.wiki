@@ -19,7 +19,7 @@ Our spindle came to us from China with no branding or model number, which is typ
 * **Power rating** (kW) = 2.2 kW
 * **Collet size** = ER20
 * **Max speed** (RPMs) = 24,000 RPM
-* **Type of cooling** = Liquid
+* **Type of cooling** = [Liquid](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#coolant-system)
 * **Runout** = Less than 0.001mm (<a href="https://en.wikipedia.org/wiki/Run-out" target="_blank">what is runout?</a>)
 
 ---
