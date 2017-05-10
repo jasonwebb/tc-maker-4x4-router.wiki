@@ -44,7 +44,7 @@ This frequency can be controlled manually via the physical interface of the devi
 
 ### Implementation notes
 1. We are currently supplying the VFD with **240V, two phase power** via a twist-to-lock socket and plug.
-2. We are currently controlling spindle speed by connecting the **???** terminal to the **???** pin of the <a href="https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-7i76---stepdir-and-io-daughtercard">7i76</a>, which LinuxCNC sends an analog **[voltage|current?]** through by way of the <a href="https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-5i25---fpga-pci-card">5i25</a>.
+2. We are currently controlling spindle speed by connecting the **???** terminal to the **pin 2** (SPINDLE OUT) on terminal strip **TB4** of the <a href="https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-7i76---stepdir-and-io-daughtercard">7i76</a>. LinuxCNC sends an analog voltage through this pin by way of the <a href="https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system#mesa-5i25---fpga-pci-card">5i25</a>.
 3. [TODO: Upload images or diagram of U,V,W, etc wiring]
 
 ### Useful links
