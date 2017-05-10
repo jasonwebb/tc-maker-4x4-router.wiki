@@ -48,7 +48,7 @@ This frequency can be controlled manually via the physical interface of the devi
 3. [TODO: Upload images or diagram of U,V,W, etc wiring]
 
 ### Useful links
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/spindle-and-coolant-system/Huanyang%20HY02D223B%20VFD%20manual.pdf) from /docs/spindle-and-coolant-system/
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/spindle-and-coolant-system/Huanyang%20HY02D223B%20VFD%20manual.pdf) from _/docs/spindle-and-coolant-system/_
 
 ---
 
