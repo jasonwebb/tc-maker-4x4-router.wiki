@@ -6,7 +6,9 @@
 Allows for faster rapids and cuts, as well as the potential ability to cut harder materials such as aluminum.
 
 #### 2. Swap out MESA 7i76/5i25 setup with a more modern solution
-A TinyG or grbl-based board with external high-power drivers would allow for far better acceleration profiles and path planning, thus reducing wear on the machine while improving speeds. By handling all trajectory planning on-board we can eliminate the old-school 5i25 and 7i76 boards and control the machine using much more ubiquitous hardware, such as a web-connected laptop or Raspberry Pi.
+A TinyG or grbl-based board with external high-power drivers would allow for far better acceleration profiles and path planning, thus reducing wear on the machine while improving speeds. 
+
+By handling all trajectory planning on a dedicated board we can eliminate the old-school parallel port and 5i25 and 7i76 boards and instead control the machine over USB and/or the internet using much more ubiquitous hardware, such as a web-connected laptop or Raspberry Pi.
 
 ## Host machine (PC)
 
