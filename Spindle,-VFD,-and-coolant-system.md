@@ -32,7 +32,7 @@ The VFD, or <a href="https://en.wikipedia.org/wiki/Variable-frequency_drive" tar
 
 Whereas we are normally used to seeing about 60 Hz in ordinary wall power, this device is able to wiggle the AC signal at anywhere between 0 and 400 Hz, corresponding to lower or higher RPMs in the spindle.
 
-This frequency can be controlled manually via the physical interface of the device, or electronically via an analog signal connected to one of its terminals.
+This frequency can be controlled manually via the physical interface of the device, or electronically via an analog signal connected to one of its terminals. We currently have this terminal connected to the 7i76 board, which allows LinuxCNC to output a signal to directly control the spindle speed as needed.
 
 ### Specifications
 * **Make/model** = Huanyang HY02D223B
