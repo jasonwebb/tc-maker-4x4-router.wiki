@@ -4,7 +4,7 @@
 Allows for faster rapids and cuts, as well as the potential ability to cut harder materials such as aluminum.
 
 #### 2. Swap out MESA 7i76/5i25 setup with a more modern solution
-A TinyG or grbl-based board with external high-power drivers would allow for far better acceleration profiles and path planning, thus reducing wear on the machine while improving speeds. By handling all trajectory planning on-board we can eliminate the old-school 5i25 and 7i76 boards and control the machine using much more ubiquitous hardware (such as a web-connected laptop or Raspberry Pi).
+A TinyG or grbl-based board with external high-power drivers would allow for far better acceleration profiles and path planning, thus reducing wear on the machine while improving speeds. By handling all trajectory planning on-board we can eliminate the old-school 5i25 and 7i76 boards and control the machine using much more ubiquitous hardware, such as a web-connected laptop or Raspberry Pi.
 
 ## Host machine (PC)
 
@@ -12,9 +12,11 @@ A TinyG or grbl-based board with external high-power drivers would allow for far
 Ubuntu has a much stronger user community than Debian, and would be easier to learn and operate for non-Linux users. 
 
 #### 2. Upgrade or replace PC hardware (especially RAM and GPU)
-Using only 2GB of RAM on integrated graphics severely limits our ability to work with larger G-code files, especially ones with complex 3D toolpaths. I recommend a custom, purpose-built build.
+Using only 2GB of RAM with an integrated graphics chipset severely limits our ability to work with larger G-code files, especially ones with complex 3D toolpaths. I recommend a custom, purpose-built machine with (1) at least 8GB of RAM, (2) a cheap dedicated GPU, and (3) a decent enough CPU to keep up with heavy user interactions and G-code parsing.
+
+It may be possible to upgrade the machine we currently have to accommodate these specs. Must investigate further.
 
 ## Mechanics
 
-### 1. Replacement angle iron ways with hardened steel ways
+#### 1. Replacement angle iron ways with hardened steel ways
 Our current V-wheels are made of hardened steel and therefore have a tendency to "mushroom" the edges of the angle irons we have. The simple solution is to install harder ways (at least as hard as the v-wheels), but re-calibration labor must be considered.
