@@ -1,3 +1,5 @@
+> **DISCLAIMER!** This section is highly opinionated and up for discussion. Think of it as a heap of possibilities that we all need to work through together to what works best for everyone!
+
 ## Electronics
 
 #### 1. Upgrade to more powerful NEMA 34 stepper motors
