@@ -1,7 +1,7 @@
 ## Machine overview
 
 | Specification | Value |
-|---            |---    |
+|:---           |:---   |
 | **Bed size** (X/Y) | |
 | **Height** (Z) | |
 | **[Spindle rating](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#spindle)** | 2.2 kW |
@@ -15,7 +15,7 @@
 
 ## Wiki sections
 | Section | Topics covered |
-|--- |--- |
+|:---     |:---            |
 | [Electronics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system) | Controller board, breakout board(s), stepper motors, endstops, cabling/wiring schemas, interconnects, and more. |
 | [Host machine (PC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC)) | Login information, PC hardware specifications, operating system and introduction to host software. |
 | [Mechanical system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) | Kinematics system, bearings, leadscrews, table, gantry and more. |
