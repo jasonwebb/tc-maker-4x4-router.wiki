@@ -77,6 +77,6 @@ We use **windshield washer fluid** as the coolant for it's antibacterial propert
 
 Plain old water can easily harbor bacteria that grow over time, which is certainly not something you want to have happening inside of an expensive spindle. Tap water also contains lots of minerals, which can build up and potentially corrode internal components. 
 
-Windshield washer fluid is also relatively cheap and available just about anywhere, so no one needs any special knowledge to keep it topped off.
+Windshield washer fluid is super cheap and available just about anywhere, so no one needs any special knowledge to keep it topped off.
 
 Finally, it's blue color makes spotting leaks and flow super easy. It's like our machine has blue blood that we can see flowing when its working!
