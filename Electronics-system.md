@@ -106,7 +106,7 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 * **Size** = NEMA 23
 * **Torque rating**
   * 305 oz-in unipolar
-  * 425 oz-in bipolar
+  * 425 oz-in bipolar (this is how we've wired them up)
 * **Voltage** = 4.2V
 * **Steps per revolution** = 200
 * **Shaft diameter** = 1/4"
