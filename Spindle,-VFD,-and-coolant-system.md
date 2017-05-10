@@ -53,7 +53,7 @@ This frequency can be controlled manually via the physical interface of the devi
 ---
 
 ## Coolant system
-Cutting through material generates a lot of heat in the spindle, as does the sheer electrical power needed to keep it spinning under load, so we need to continuously pump liquid through it to transport the heat away. To do this we have a coolant pump sitting in 5 gallon bucket filled with windshield wiper fluid
+Cutting through material generates a lot of heat in the spindle, as does the sheer electrical power needed to keep it spinning under load, so we need to continuously pump liquid through it to transport the heat away. To do this we have a coolant pump sitting in a 5 gallon bucket filled with windshield washer fluid, which gets pumped to the spindle through one tube and returns back to the bucket through another tube.
 
 > **WARNING:** Do not use the spindle to cut any material until you've turned on the coolant pump and made sure its working! You wouldn't want our fancy, expensive spindle to melt and/or start a fire!
 
@@ -70,10 +70,13 @@ Cutting through material generates a lot of heat in the spindle, as does the she
 * Inner and outer diameters?
 
 ### Coolant
-We use **windshield wiper fluid** as the coolant for it's antibacterial properties, low cost, ubiquity, and coloring. 
+
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Windshield%20washer%20fluid.jpg"><img width="200" height="200" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/spindle-and-coolant-system/Windshield%20washer%20fluid.jpg"></a>
+
+We use **windshield washer fluid** as the coolant for it's antibacterial properties, low cost, ubiquity, and coloring. 
 
 Plain old water can easily harbor bacteria that grow over time, which is certainly not something you want to have happening inside of an expensive spindle. Tap water also contains lots of minerals, which can build up and potentially corrode internal components. 
 
-Windshield wiper fluid is also relatively cheap and available just about anywhere, so no one needs any special knowledge to keep it topped off.
+Windshield washer fluid is also relatively cheap and available just about anywhere, so no one needs any special knowledge to keep it topped off.
 
 Finally, it's blue color makes spotting leaks and flow super easy. It's like our machine has blue blood that we can see flowing when its working!
