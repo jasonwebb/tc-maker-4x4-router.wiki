@@ -4,7 +4,7 @@
 </p>
 
 ## Hardware specifications
-* **Make/model** = Dell ???
+* **Make/model** = HP Z220
 * **RAM** = 2GB
 * **CPU** = Intel Core i5-3470 @ 3.20 GHz
 * **GPU** = Intel HD Graphics 2500 (integrated with CPU)
