@@ -18,6 +18,9 @@
 * Debian 7.9 "Wheezy"
 
 ## Host software
+
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/software/LinuxCNC%20logo.png"><img align="right" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/software/LinuxCNC%20logo.png" /></a>
+
 The primary application used to interact with the CNC machine itself is called **LinuxCNC**, and is used for everything from parsing and simulating G-code to communicating directly with the machine via the 5i25 expansion card.
 
 LinuxCNC is complex and somewhat difficult to learn, so more thorough documentation is being made available on the dedicated [Software page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Software).
