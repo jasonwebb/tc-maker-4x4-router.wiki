@@ -3,6 +3,8 @@
   <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 breakout</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a> - <a href="#stepper-motors">Stepper motors</a> - <a href="#endstops">Endstops</a>
 </p>
 
+---
+
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"><img align="center" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"></a>
 
 ## MESA 5i25 - FPGA PCI card
@@ -108,6 +110,9 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
   * 305 oz-in bipolar (this is how we've wired them up)
   * 425 oz-in unipolar
 * **Voltage** = 4.2V
+* **Current rating** (per phase)
+  * 2.12A bipolar
+  * 3.0A unipolar
 * **Steps per revolution** = 200
 * **Shaft diameter** = 1/4"
 
