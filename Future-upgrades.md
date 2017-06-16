@@ -10,6 +10,12 @@ A TinyG or grbl-based board with external high-power drivers would allow for far
 
 By handling all trajectory planning on a dedicated board we can eliminate the old-school parallel port and 5i25 and 7i76 boards and instead control the machine over USB and/or the internet using much more ubiquitous hardware, such as a web-connected laptop or Raspberry Pi.
 
+Right now I'm thinking of the following setup:
+* Arduino Uno running Grbl 1.1
+* Screw terminal shield for Arduino for simpler wiring
+* 4 x TB6600 stepper motor drivers
+* A 24V @ 15A power supply
+
 ## Host machine (PC)
 
 #### 1. Upgrade OS to latest compatible version of Ubuntu
