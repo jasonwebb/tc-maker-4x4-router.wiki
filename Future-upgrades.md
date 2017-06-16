@@ -28,7 +28,7 @@ It may be possible to upgrade the machine we currently have to accommodate these
 
 ## Mechanics
 
-#### 1. Replacement angle iron ways with hardened steel ways
+#### 1. Replace angle iron ways with hardened steel ways
 Our current V-wheels are made of hardened steel and therefore have a tendency to "mushroom" the edges of the angle irons we have. The simple solution is to install harder ways (at least as hard as the v-wheels), but re-calibration labor must be considered.
 
 #### 2. Rebuild or replace gantry carriages
