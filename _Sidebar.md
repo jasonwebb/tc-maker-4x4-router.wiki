@@ -1,1 +1,0 @@
-If you are a member of TC Maker and would like to help improve this documentation, please shoot me a message and I'll get you added as a collaborator!
