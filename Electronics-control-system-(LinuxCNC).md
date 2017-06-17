@@ -2,9 +2,9 @@
   <em>Quick links</em><br>
   <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 breakout</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a>
 </p>
-
----
-
+  
+<br>
+  
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"><img align="center" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"></a>
 
 ## MESA 5i25 - FPGA PCI card
@@ -27,9 +27,9 @@ The MESA 5i25 is a high-performance expansion card inside of the host machine PC
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=55)
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%205i25%20manual.pdf) from _/docs/electronics_
 * [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronics/MESA%205i25%20-%20support%20software.zip) from _/software/electronics_
-
----
-
+  
+<br>
+  
 ## MESA 7i76 - step/dir and I/O daughtercard
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MESA%207i76%20daughtercard.png"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%207i76%20daughtercard.png"></a>
@@ -62,9 +62,9 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from _/docs/electronics_
-
----
-
+  
+<br>
+  
 ## Stepper motor driver board
 The machine uses a **HobbyCNC PRO Rev1 Chopper Driver Board** to efficiently control the stepper motors. This board takes as inputs two logic-level (5V) signals per motor - one to tell the appropriate motor driver to "**step**", and one to tell it what direction ("**dir**") to step in (clockwise or counter-clockwise). 
 
