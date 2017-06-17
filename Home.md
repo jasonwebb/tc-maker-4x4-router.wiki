@@ -11,8 +11,9 @@
 | **Electronic platforms** | MESA [5i25](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#mesa-5i25---fpga-pci-card) + [7i76](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#mesa-7i76---stepdir-and-io-daughtercard), with [HobbyCNC Chopper Driver (rev1)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#stepper-motor-driver-board) |
 | **[Stepper motors](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical#stepper-motors)** | Bipolar NEMA 23s with 305 oz-in of torque |
 | **Dual Y axis motors** | Yes |
-
-
+  
+<br>
+  
 ## Overview of wiki sections
 
 ### Fundamentals
