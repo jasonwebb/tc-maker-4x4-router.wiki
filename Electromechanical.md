@@ -41,9 +41,9 @@ _[TODO: map wire colors to DB15 pin numbers]_
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
 * [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from _/docs/electronics_
 * Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how the motors work with the kinematics system
-
----
-
+  
+<br>
+  
 ## Endstops
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MIcroswitch.jpg"><img align="right" width="200" height="157" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MIcroswitch.jpg"></a>
 
