@@ -8,7 +8,9 @@ The mobile control station contains all of the electronics and hardware necessar
 * [Stepper motor drivers](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system-(LinuxCNC)#stepper-motor-driver-board)
 * [VFD](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#vfd)
 * [AC relays allowing for software control of dust collector and coolant pump](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system-(LinuxCNC)#ac-relays)
-
+  
+<br>
+  
 # Interconnect panel
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/interconnect-panel.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/interconnect-panel.png" /></a>
 
