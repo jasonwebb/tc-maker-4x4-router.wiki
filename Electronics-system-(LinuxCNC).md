@@ -116,6 +116,18 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 * **Steps per revolution** = 200
 * **Shaft diameter** = 1/4"
 
+### Wiring to DB15 connectors
+_[TODO: map wire colors to DB15 pin numbers]_
+
+* Red - A
+* Yellow - !A
+* Blue - C
+* Black - !C
+* White - B
+* Orange - !B
+* Brown - D
+* Green - !D
+
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
 * [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from _/docs/electronics_
@@ -135,8 +147,11 @@ Endstops also enable us to "home" the machine, which makes sure that the physica
   * Both of the min endstops are wired up in series such that the control board (MESA 7i76) only sees a change in signal when _both_ of the switches are actuated, thus indicating that both ends of the gantry are moving in sync. The max endstops are wired up the same way.
 * **Z axis** uses one endstop for the min position only.
 
-### Wiring
-[TODO - Describe how switches are wired (NC or NO)]
+### Wiring to 1/8" mono audio cables
+_[TODO: map NC/NO/GND terminals to audio jack terminals]_
+
+* NC/NO wire
+* GND wire
 
 ### Useful links
 * Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how and where the endstops are mounted
