@@ -1,6 +1,6 @@
 [TO-DO]
 
-_{insert annotated diagram of internal layout of box}_
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/mobile-control-station-layout.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/mobile-control-station-layout.png" /></a>
 
 The mobile control station contains all of the electronics and hardware necessary to run the CNC machine, all while keeping the contents clean and cool with active filtration and ventilation. It contains the following:
 
