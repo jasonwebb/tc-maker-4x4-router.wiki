@@ -1,0 +1,61 @@
+
+
+## Stepper motors
+<a href="hhttps://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"></a>
+
+A total of four identical stepper motors are used to move various parts of the machine around. These NEMA 23 motors are the most powerful ones offered by HobbyCNC, and should be more than capable of providing the power needed to cut through some fairly tough materials.
+
+Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis shares two motors for more even movement of the gantry (so long as the rails and gantry are perfectly parallel). 
+
+### Specifications
+* **Model** = 23-305-DS8A
+* **Size** = NEMA 23
+* **Torque rating**
+  * 305 oz-in bipolar (this is how we've wired them up)
+  * 425 oz-in unipolar
+* **Voltage** = 4.2V
+* **Current rating** (per phase)
+  * 2.12A bipolar
+  * 3.0A unipolar
+* **Steps per revolution** = 200
+* **Shaft diameter** = 1/4"
+
+### Wiring to DB15 connectors
+_[TODO: map wire colors to DB15 pin numbers]_
+
+* Red - A
+* Yellow - !A
+* Blue - C
+* Black - !C
+* White - B
+* Orange - !B
+* Brown - D
+* Green - !D
+
+### Useful links
+* [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
+* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from _/docs/electronics_
+* Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how the motors work with the kinematics system
+
+---
+
+## Endstops
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MIcroswitch.jpg"><img align="right" width="200" height="157" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MIcroswitch.jpg"></a>
+
+Endstops are mechanical switches that are rigidly mounted at the extreme ends of all linear motion rails such that the control hardware and software can accurately sense when it needs to stop, even if the current command is telling it to continue. This is necessary for the safe operation of the machine, especially with new users, large designs and/or high speeds.
+
+Endstops also enable us to "home" the machine, which makes sure that the physical position of the machine in space matches the position that the host software believes it to be at. 
+
+* **X axis** uses two endstops - one for min and one for max.
+* **Y axis** uses four endstops - two per side for both min and max. 
+  * Both of the min endstops are wired up in series such that the control board (MESA 7i76) only sees a change in signal when _both_ of the switches are actuated, thus indicating that both ends of the gantry are moving in sync. The max endstops are wired up the same way.
+* **Z axis** uses one endstop for the min position only.
+
+### Wiring to 1/8" mono audio cables
+_[TODO: map NC/NO/GND terminals to audio jack terminals]_
+
+* NC/NO wire
+* GND wire
+
+### Useful links
+* Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how and where the endstops are mounted
