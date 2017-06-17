@@ -1,5 +1,3 @@
-[TO-DO]
-
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/mobile-control-station-layout.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/mobile-control-station-layout.png" /></a>
 
 The mobile control station contains all of the electronics and hardware necessary to run the CNC machine, all while keeping the contents clean and cool with active filtration and ventilation. It contains the following:
@@ -9,6 +7,13 @@ The mobile control station contains all of the electronics and hardware necessar
 * [MESA 7i76 breakout board](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system-(LinuxCNC)#mesa-7i76---stepdir-and-io-daughtercard)
 * [Stepper motor drivers](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system-(LinuxCNC)#stepper-motor-driver-board)
 * [VFD](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#vfd)
+* [AC relays allowing for software control of dust collector and coolant pump](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system-(LinuxCNC)#ac-relays)
 
 # Interconnect panel
-_{insert diagram of interconnect panel and wiring schema, when completed}_
+_{TODO: insert diagram of interconnect panel and wiring schema, when completed}_
+
+For the control station to be truly mobile, every connection to external components like the stepper motors, endstops and spindle are broken out to various panels and outlets for easy plugging and unplugging.
+
+* _[TODO: link to stepper motor wiring schema]_
+* _[TODO: link to endstop wiring schema]_
+* _[TODO: link to spindle output wiring schema]_
