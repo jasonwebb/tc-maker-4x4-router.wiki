@@ -1,4 +1,7 @@
-
+<p align="center">
+  <em>Quick links</em><br>
+  <a href="#stepper-motors">Stepper motors</a> - <a href="#endstops">Endstops</a>
+</p>
 
 ## Stepper motors
 <a href="hhttps://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20motor%20-%2023-305-DS8A.jpg"></a>
