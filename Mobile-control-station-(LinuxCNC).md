@@ -10,7 +10,7 @@ The mobile control station contains all of the electronics and hardware necessar
 * [AC relays allowing for software control of dust collector and coolant pump](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-system-(LinuxCNC)#ac-relays)
 
 # Interconnect panel
-_{TODO: insert diagram of interconnect panel and wiring schema, when completed}_
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/interconnect-panel.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/interconnect-panel.png" /></a>
 
 For the control station to be truly mobile, every connection to external components like the stepper motors, endstops and spindle are broken out to various panels and outlets for easy plugging and unplugging.
 
