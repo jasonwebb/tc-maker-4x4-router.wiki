@@ -15,7 +15,9 @@ Right now I'm thinking of the following setup:
 * Screw terminal shield for Arduino for simpler wiring
 * 4 x TB6600 stepper motor drivers
 * A 24V @ 15A power supply
-
+  
+<br>
+  
 ## Host machine (PC)
 
 #### 1. Upgrade OS to latest compatible version of Ubuntu
