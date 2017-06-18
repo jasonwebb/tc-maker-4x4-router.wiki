@@ -17,3 +17,6 @@
     * If the green light is not lit, flip the switch labelled "Step Drive".
     * If the light still does not come on, check that the power cord is plugged in to a working socket. Also check that the power strip inside the control box has not had its fuse tripped.
 6. Plug in the **220V power cord** to the twist-lock outlet on the interconnect panel.
+
+## Software setup
+_[TODO]_
