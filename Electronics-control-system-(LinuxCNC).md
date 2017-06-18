@@ -1,6 +1,6 @@
 <p align="center">
   <em>Quick links</em><br>
-  <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 breakout</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a>
+  <a href="#mesa-5i25---fpga-pci-card">MESA 5i25 PCI card</a> - <a href="#mesa-7i76---stepdir-and-io-daughtercard">MESA 7i76 breakout</a> - <a href="#stepper-motor-driver-board">Stepper motor driver</a> - <a href="#ac-relays">AC relays</a>
 </p>
   
 <br>
@@ -47,11 +47,11 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 ### Overview of connectors
 | Header | Functionality |
 |:---    |:---           |
-| **TB1** | External power for board. See page 10 of the manual for details. |
-| **TB2** | Step/dir signals for 4 motors, with +5V and GND for each. See page 5 of the manual for details. |
-| **TB3** | Step/dir signals for the 5th motor, along with spindle encoder inputs and an RS-422 serial interface for expansion. See page 6 of the manual for details. |
-| **TB4** | Isolated analog output and control signals for the spindle. See page 7 of the manual for details. |
-| **TB5** and **TB6** | Total of 48 general purpose I/O pins for use with endstops, relays, lighting and more. See page 8 of the manual for details. |
+| **TB1** | External power for board. <br>_See page 10 of the manual for details._ |
+| **TB2** | Step/dir signals for 4 motors, with +5V and GND for each. <br>_See page 5 of the manual for details._ |
+| **TB3** | Step/dir signals for the 5th motor, along with spindle encoder inputs and an RS-422 serial interface for expansion. <br>_See page 6 of the manual for details._ |
+| **TB4** | Isolated analog output and control signals for the spindle. <br>_See page 7 of the manual for details._ |
+| **TB5** and **TB6** | Total of 48 general purpose I/O pins for use with endstops, relays, lighting and more. <br>_See page 8 of the manual for details._ |
 
 ### Implementation notes
 [TODO create a diagram of 7i76 with pins we are using]
@@ -95,12 +95,21 @@ Whereas it is the job of the 5i25 PCI card inside of the PC to generate these lo
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Pactec%20DM-4%20enclosure.jpg"><img width="150" height="89" align="right" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Pactec%20DM-4%20enclosure.jpg"></a>
 
 The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pactecenclosures.com/product-detail.php?productid=75&seriesid=46&classid=26) with a custom design handcut into the [front](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20driver%20case%20-%20panel%20design%20-%20front.jpg) and [back](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20driver%20case%20-%20panel%20design%20-%20back.jpg) panels. These designs are available in the _media/electronics_ folder of the repo.
-
-# AC relays
+  
+<br>
+  
+## AC relays
 _[TODO: insert image of SSRs]_
 
 We use three solid-state relays (SSRs) to turn on and off various AC devices using low-voltage DC signals via the 7i76, effectively allowing for control of such things as the dust collector and coolant pump using LinuxCNC.
 
+### Specifications
+* **Model number** - 
+* **Maximum AC current** -
+* **Trigger voltage** - 
+* **Trigger current**
+
+### Connections to 7i76 board
 | AC device | 7i76 pin |
 |:---       |:---      |
 | Dust collector | |
