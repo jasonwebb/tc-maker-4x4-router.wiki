@@ -16,6 +16,6 @@ The mobile control station contains all of the electronics and hardware necessar
 
 For the control station to be truly mobile, every connection to external components like the stepper motors, endstops and spindle are broken out to various panels and outlets for easy plugging and unplugging.
 
-* [Stepper motor wiring schema](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical#wiring-to-db15-connectors)
-* [Endstop wiring schema](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical#wiring-to-18-mono-audio-cables)
-* _[TODO: link to spindle output wiring schema]_
+* [Stepper motor wiring schema](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical#wiring-schema-for-db15-connectors)
+* [Endstop wiring schema](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical#wiring-schema-for-18-mono-audio-cables)
+* [Spindle wiring schema](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#wiring-schema-to-3-pin-xlr-cable)
