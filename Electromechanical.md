@@ -23,7 +23,7 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 * **Steps per revolution** = 200
 * **Shaft diameter** = 1/4"
 
-### Wiring to DB15 connectors
+### Wiring schema for DB15 connectors
 _[TODO: map wire colors to DB15 pin numbers]_
 
 | Color | Phase | DB15 pin |
@@ -56,7 +56,7 @@ Endstops also enable us to "home" the machine, which makes sure that the physica
   * Both of the min endstops are wired up in series such that the control board (MESA 7i76) only sees a change in signal when _both_ of the switches are actuated, thus indicating that both ends of the gantry are moving in sync. The max endstops are wired up the same way.
 * **Z axis** uses one endstop for the min position only.
 
-### Wiring to 1/8" mono audio cables
+### Wiring schema for 1/8" mono audio cables
 _[TODO: map NC/NO/GND terminals to audio jack terminals]_
 
 | Terminal | Audio jack pin |
