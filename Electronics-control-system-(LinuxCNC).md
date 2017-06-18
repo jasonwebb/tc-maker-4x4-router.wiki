@@ -56,10 +56,36 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 ### Implementation notes
 [TODO create a diagram of 7i76 with pins we are using]
 
-1. [TODO power supply rating and input pins]
-2. [TODO endstop pin mapping]
-3. [TODO spindle pin mapping]
-4. [TODO AC relays and other I/O pins]
+#### TB1 - field (external) power
+| Pin | Connected to |
+|:--- |:--- |
+| 1 | All endstops' common |
+| 2-4 | - |
+| 5 | 12V input from power supply |
+| 6-7 | - |
+| 8 | Ground from power supply |
+
+#### TB2 - step/dir for motors 0-3
+| Pin | Connected to |
+|:--- |:--- |
+| 1 | ??? |
+| 2 | - |
+| 3 | X step |
+| 4 | - |
+| 5 | X dir |
+| 6-8 | - |
+| 9 | Y1 step |
+| 10 | - |
+| 11 | Y1 dir |
+| 12-14 | - |
+| 15 | Z step |
+| 16 | - |
+| 17 | Z dir |
+| 18-20 | - |
+| 21 | Y2 step |
+| 22 | - |
+| 23 | Y2 dir |
+| 24 | - |
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
