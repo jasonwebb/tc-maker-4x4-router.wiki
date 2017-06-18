@@ -109,9 +109,9 @@ We use three solid-state relays (SSRs) to turn on and off various AC devices usi
 * **Trigger voltage** - 3-32VDC
 * **Trigger current** - 7.5mA at 12VDC
 
-### Connections to 7i76 board
-| AC device | 7i76 pin |
+### Trigger connections
+| AC device | Triggered by |
 |:---       |:---      |
-| Spindle power | |
-| Coolant pump | _Connected to same pin as spindle power_ |
-| Dust collector | |
+| Spindle power | Switch on interconnect panel labelled "Spindle" |
+| Coolant pump | Connected to spindle power trigger |
+| Dust collector | MESA 7i76 header TB6, pin 17 (OUTPUT0) |
