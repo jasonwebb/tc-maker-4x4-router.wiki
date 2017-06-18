@@ -29,7 +29,7 @@
 
 | Section | Topics covered |
 |:---     |:---            |
-| [Electronics control system (LinuxCNC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)) | Controller board, breakout board(s), stepper motors, endstops, cabling/wiring schemas, interconnects, and more. |
+| [Electronics control system (LinuxCNC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)) | Controller board, breakout board(s), and HobbyCNC stepper motor driver |
 | [Host machine (PC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC)) | Login information, PC hardware specifications, operating system and introduction to host software. |
 | [Mobile control station (LinuxCNC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mobile-control-station-(LinuxCNC)) | Wooden box being built to securely house all of the "brains" (and some of the "guts") of the CNC, including the PC, driver boards, coolant pump (and reservoir). |
 | [Using LinuxCNC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Using-LinuxCNC) | A guide to using the software loaded on the host machine PC that allows for direct operation of CNC machine. |
