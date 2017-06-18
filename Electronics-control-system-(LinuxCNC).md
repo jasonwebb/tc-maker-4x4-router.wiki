@@ -59,7 +59,7 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 #### TB1 - field (external) power
 | Pin | Connected to |
 |:--- |:--- |
-| 1 | All endstops' common |
+| 1 | Rings of all endstop audio jacks |
 | 2-4 | - |
 | 5 | 12V input from power supply |
 | 6-7 | - |
