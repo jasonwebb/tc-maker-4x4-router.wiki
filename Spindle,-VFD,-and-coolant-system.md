@@ -51,7 +51,7 @@ This frequency can be controlled manually via the physical interface of the devi
 ### Wiring schema to 3-pin XLR cable
 _[TODO: document wiring schema]_
 
-| VFD | XLR pin |
+| VFD pin | XLR pin |
 |:---     |:---     |
 | U       | | 
 | V       | |
