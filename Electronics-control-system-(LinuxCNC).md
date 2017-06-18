@@ -87,6 +87,42 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 | 23 | Y2 dir |
 | 24 | - |
 
+#### TB3 - step/dir for motor 4, encoders and RS-422
+| Pin | Connected to |
+|:--- |:--- |
+| 1 | Ground for ??? |
+| 2-23 | - |
+| 24 | Ground for AC relays |
+
+#### TB4 - spindle control
+| Pin | Connected to |
+|:--- |:--- |
+| 1 | Spindle speed signal ground |
+| 2 | Spindle speed signal analog output |
+| 3 | Spindle speed signal Vcc  |
+| 4-5 | - |
+| 6 | Spindle enable |
+| 7 | Spindle direction (inverted) |
+| 8 | - |
+
+#### TB5 - field I/O
+_Not used_
+
+#### TB6 - field I/O
+| Pin | Connected to |
+|:--- |:--- |
+| 1 | Endstop ??? signal |
+| 2 | Endstop ??? signal |
+| 3 | Endstop ??? signal |
+| 4 | Endstop ??? signal |
+| 5 | Endstop ??? signal |
+| 6 | Endstop ??? signal |
+| 7 | Endstop ??? signal |
+| 8-16 | - |
+| 17 | Trigger for dust collector's AC relay |
+| 18-24 | - |
+
+
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
 * [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from _/docs/electronics_
