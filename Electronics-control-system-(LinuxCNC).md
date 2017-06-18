@@ -68,7 +68,7 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 #### TB2 - step/dir for motors 0-3
 | Pin | Connected to |
 |:--- |:--- |
-| 1 | ??? |
+| 1 | Stepper motor driver ground |
 | 2 | - |
 | 3 | X step |
 | 4 | - |
