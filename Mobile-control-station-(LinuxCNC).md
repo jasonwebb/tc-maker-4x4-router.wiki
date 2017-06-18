@@ -4,10 +4,10 @@ The mobile control station contains all of the electronics and hardware necessar
 
 * [PC running LinuxCNC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC))
 * [Coolant pump immersed in 5 gallon bucket of coolant](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#coolant-system)
-* [MESA 7i76 breakout board](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#mesa-7i76---stepdir-and-io-daughtercard)
-* [Stepper motor drivers](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#stepper-motor-driver-board)
+* [MESA 7i76 breakout board](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)#mesa-7i76---stepdir-and-io-daughtercard)
+* [Stepper motor drivers](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)#stepper-motor-driver-board)
 * [VFD](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#vfd)
-* [AC relays allowing for software control of dust collector, spindle power and coolant pump](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#ac-relays)
+* [AC relays allowing for software control of dust collector, spindle power and coolant pump](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)#ac-relays)
   
 <br>
   
