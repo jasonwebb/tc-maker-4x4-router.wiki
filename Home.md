@@ -8,7 +8,7 @@
 | **[Max spindle speed](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#spindle)** | 24,000 RPM |
 | **Max travel speed** (non-cutting) | _Impossible to know, but would be good to publicly record a "known safe" travel speed for rapids to avoid mishaps due to assumptions._ |
 | **Host software** | [LinuxCNC 2.7.8 running on Debian 7.9](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Using-LinuxCNC) |
-| **Electronic platforms** | MESA [5i25](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#mesa-5i25---fpga-pci-card) + [7i76](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#mesa-7i76---stepdir-and-io-daughtercard), with [HobbyCNC Chopper Driver (rev1)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#stepper-motor-driver-board) |
+| **Electronic platforms** | _For LinuxCNC workflow_ <br>MESA [5i25](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#mesa-5i25---fpga-pci-card) + [7i76](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#mesa-7i76---stepdir-and-io-daughtercard), with [HobbyCNC Chopper Driver (rev1)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronics-control-system-(LinuxCNC)#stepper-motor-driver-board)|
 | **[Stepper motors](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical#stepper-motors)** | Bipolar NEMA 23s with 305 oz-in of torque |
 | **Dual Y axis motors** | Yes |
   
