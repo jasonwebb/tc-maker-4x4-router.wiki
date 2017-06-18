@@ -5,11 +5,11 @@
   
 <br>
   
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"><img align="center" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Overview%20of%20electronics%20system.png"></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/Overview%20of%20electronics%20system.png"><img align="center" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/Overview%20of%20electronics%20system.png"></a>
 
 ## MESA 5i25 - FPGA PCI card
 
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MESA%205i25%20PCI%20card.png"><img align="right" width="200" height="121" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%205i25%20PCI%20card.png"></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA%205i25%20PCI%20card.png"><img align="right" width="200" height="121" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA%205i25%20PCI%20card.png"></a>
 
 The MESA 5i25 is a high-performance expansion card inside of the host machine PC that is specially designed to provide the computing power needed to efficiently and quickly calculate the complex coordinated movement trajectories (including acceleration profiles, look-ahead planning, and more) of all of the motors. These trajectories are chopped up into very fast "step" and "dir" signals for each motor, which are all output in real-time through the 5i25's DB25 parallel port.
 
@@ -32,7 +32,7 @@ The MESA 5i25 is a high-performance expansion card inside of the host machine PC
   
 ## MESA 7i76 - step/dir and I/O daughtercard
 
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/MESA%207i76%20daughtercard.png"><img align="right" width="200" height="150" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/MESA%207i76%20daughtercard.png"></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA%207i76%20daughtercard.png"><img align="right" width="200" height="150" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA%207i76%20daughtercard.png"></a>
 
 The MESA 7i76 is designed to be a kind of breakout board for the MESA 5i25 (or similar) PCI card, essentially allowing for easier access to the pins its DB25 parallel port. 
 
@@ -154,14 +154,14 @@ Whereas it is the job of the 5i25 PCI card inside of the PC to generate these lo
 
 ### Enclosure
 
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/Pactec%20DM-4%20enclosure.jpg"><img width="150" height="89" align="right" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Pactec%20DM-4%20enclosure.jpg"></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/Pactec%20DM-4%20enclosure.jpg"><img width="150" height="89" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/Pactec%20DM-4%20enclosure.jpg"></a>
 
-The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pactecenclosures.com/product-detail.php?productid=75&seriesid=46&classid=26) with a custom design handcut into the [front](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20driver%20case%20-%20panel%20design%20-%20front.jpg) and [back](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/electronics/Stepper%20driver%20case%20-%20panel%20design%20-%20back.jpg) panels. These designs are available in the _media/electronics_ folder of the repo.
+The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pactecenclosures.com/product-detail.php?productid=75&seriesid=46&classid=26) with a custom design handcut into the [front](https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/Stepper%20driver%20enclosure%20-%20panel%20design%20-%20front.jpg) and [back](https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/Stepper%20driver%20enclosure%20-%20panel%20design%20-%20back.jpg) panels. These designs are available in the _media/electronics_ folder of the repo.
   
 <br>
   
 ## AC relays
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/AC%20relays.jpg" target="_blank"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/AC%20relays.jpg" /></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/AC%20relays.jpg" target="_blank"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/AC%20relays.jpg" /></a>
 
 We use three solid-state relays (SSRs) to turn on and off various AC devices using low-voltage DC signals via the 7i76, effectively allowing for control of such things as the dust collector and coolant pump using LinuxCNC.
 
