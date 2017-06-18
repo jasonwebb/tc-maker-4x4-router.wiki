@@ -23,7 +23,7 @@
 | [Electromechanical](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical) | Specifications, wiring schemas, and mounting solutions for stepper motors and endstops. |
 | [Mechanical system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) | Kinematics system, bearings, leadscrews, table, gantry and more. |
 | [Spindle, VFD, and coolant system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system) | Spindle specifications, VFD information, coolant pump, tubing, wiring, and more. |
-| [Future upgrades](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Wishlist-and-future-upgrades) | |
+| [Future upgrades](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Wishlist-and-future-upgrades) | Planned and proposed upgrades for the machine. |
 
 ### Specific to LinuxCNC workflow
 
