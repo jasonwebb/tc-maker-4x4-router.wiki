@@ -99,19 +99,19 @@ The stepper driver board is housed in a [Pactec DM-4 enclosure](https://www.pact
 <br>
   
 ## AC relays
-_[TODO: insert image of SSRs]_
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/AC%20relays.jpg" target="_blank"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronics/AC%20relays.jpg" /></a>
 
 We use three solid-state relays (SSRs) to turn on and off various AC devices using low-voltage DC signals via the 7i76, effectively allowing for control of such things as the dust collector and coolant pump using LinuxCNC.
 
 ### Specifications
-* **Model number** - 
-* **Maximum AC current** -
-* **Trigger voltage** - 
-* **Trigger current**
+* **Model number** - SSR-40A DA
+* **Maximum AC current** - 40A
+* **Trigger voltage** - 3-32VDC
+* **Trigger current** - 7.5mA at 12VDC
 
 ### Connections to 7i76 board
 | AC device | 7i76 pin |
 |:---       |:---      |
-| Dust collector | |
+| Spindle power | |
 | Coolant pump | |
-| ??? | |
+| Dust collector | |
