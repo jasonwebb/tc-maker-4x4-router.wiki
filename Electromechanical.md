@@ -23,10 +23,10 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 * **Steps per revolution** = 200
 * **Shaft diameter** = 1/4"
 
-### Wiring schema for DB15 connectors
-_[TODO: map wire colors to DB15 pin numbers]_
+### Wiring schema for DB9 connectors
+_[TODO: map wire colors to DB9 pin numbers]_
 
-| Color | Phase | DB15 pin |
+| Color | Phase | DB9 pin |
 |:---   |:---   |:---      |
 | Red | A | |
 | Yellow | !A | |
