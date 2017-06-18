@@ -113,5 +113,5 @@ We use three solid-state relays (SSRs) to turn on and off various AC devices usi
 | AC device | 7i76 pin |
 |:---       |:---      |
 | Spindle power | |
-| Coolant pump | |
+| Coolant pump | _Connected to same pin as spindle power_ |
 | Dust collector | |
