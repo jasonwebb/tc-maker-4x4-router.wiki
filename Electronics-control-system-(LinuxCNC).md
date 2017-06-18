@@ -109,18 +109,18 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 _Not used_
 
 #### TB6 - field I/O
-| Pin | Connected to |
-|:--- |:--- |
-| 1 | Endstop ??? signal |
-| 2 | Endstop ??? signal |
-| 3 | Endstop ??? signal |
-| 4 | Endstop ??? signal |
-| 5 | Endstop ??? signal |
-| 6 | Endstop ??? signal |
-| 7 | Endstop ??? signal |
-| 8-16 | - |
-| 17 | Trigger for dust collector's AC relay |
-| 18-24 | - |
+| Pin | Type | Connected to |
+|:--- |:--- |:--- |
+| 1 | Input | Endstop ??? signal |
+| 2 | Input | Endstop ??? signal |
+| 3 | Input | Endstop ??? signal |
+| 4 | Input | Endstop ??? signal |
+| 5 | Input | Endstop ??? signal |
+| 6 | Input | Endstop ??? signal |
+| 7 | Input | Endstop ??? signal |
+| 8-16 | - | - |
+| 17 | Output| Trigger for dust collector's AC relay |
+| 18-24 | - | - |
 
 
 ### Useful links
