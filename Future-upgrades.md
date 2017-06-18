@@ -27,7 +27,9 @@ Ubuntu has a much stronger user community than Debian, and would be easier to le
 Using only 2GB of RAM with an integrated graphics chipset severely limits our ability to work with larger G-code files, especially ones with complex 3D toolpaths. I recommend a custom, purpose-built machine with (1) at least 8GB of RAM, (2) a cheap dedicated GPU, and (3) a decent enough CPU to keep up with heavy user interactions and G-code parsing.
 
 It may be possible to upgrade the machine we currently have to accommodate these specs. Must investigate further.
-
+  
+<br>
+  
 ## Mechanics
 
 #### 1. Replace angle iron ways with hardened steel ways
