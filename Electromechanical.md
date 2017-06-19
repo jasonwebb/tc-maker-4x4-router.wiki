@@ -24,18 +24,22 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 * **Shaft diameter** = 1/4"
 
 ### Wiring schema for DB9 connectors
+We are wiring the stepper motors in **bi-polar** configuration, which involves tying the center-most phases together ultimately form two phases (thus "bi-polar").
+
+For these motors this means tying together the yellow and blue wires, as well as tying together the orange and black wires.
+
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electromechanical/stepper-motor-db9-schema.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electromechanical/stepper-motor-db9-schema.png"></a>
 
 | Color | Phase | DB9 pin |
 |:---   |:---   |:---      |
 | Red | A | 5 |
-| Yellow | !A | 4 |
-| Blue | C | 4 |
-| Black | !C | 9 |
+| Yellow | A common | 4 |
+| Blue | A common | 4 |
+| Black | !A | 9 |
 | White | B | 2 |
-| Orange | !B | 3 |
-| Brown | D | 3 |
-| Green | !D | 1 |
+| Orange | B common | 3 |
+| Brown | B common | 3 |
+| Green | !B | 1 |
 
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
@@ -57,6 +61,8 @@ Endstops also enable us to "home" the machine, which makes sure that the physica
 * **Z axis** uses one endstop for the min position only.
 
 ### Wiring schema for 1/8" mono audio cables
+The endstops are wired such that they always pass a positive voltage (supplied at the GND pin) back to the 7i76 breakout board until the switch is actuated. Actuating the switch breaks this circuit, which the 7i76 reads as a "low" or "0" state.
+
 | Terminal | Audio jack pin |
 |:---      |:---            |
 | NC       | Tip |
