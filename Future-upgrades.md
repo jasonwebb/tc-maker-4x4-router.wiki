@@ -14,10 +14,10 @@ Right now I'm thinking of the following setup:
 
 | Part | Qty | Cost | Source |
 |:--- |:--- |:--- |:---
-| Arduino Uno running Grbl 1.1 | 1 | | |
-| Screw terminal shield for Arduino for simpler wiring | 1 | | |
-| TB6600 stepper motor drivers | 4 | | |
-| 24V @ 15A power supply | 1 | | |
+| Arduino Uno running Grbl 1.1 | 1 | $10.99 | [Amazon](https://smile.amazon.com/Elegoo-ATmega328P-ATMEGA16U2-Compatible-Arduino/dp/B01EWOE0UU/) |
+| Screw terminal shield for Arduino for simpler wiring | 1 | $6.99 | [Amazon](https://smile.amazon.com/Phantom-YoYo-compatible-Prototyping-Boardproto/dp/B00ENEXREA/ref=sr_1_13?ie=UTF8&qid=1497989413&sr=8-13&keywords=screw+shield+arduino) |
+| TB6600 stepper motor drivers | 4 | $43.99 | [eBay](http://www.ebay.com/itm/5PCS-CNC-Single-Axis-4A-TB6600-2-4-Phase-Hybrid-Stepper-Motor-Drivers-Controller-/152454930223?hash=item237f059f2f:g:Jo4AAOSwB-1YrUm8) |
+| 24V @ 15A power supply | 1 | $20.49 | [Amazon](https://smile.amazon.com/NEWSTYLE-Universal-Regulated-Switching-Computer/dp/B01CS5G8J6/ref=sr_1_3?ie=UTF8&qid=1497989278&sr=8-3&keywords=24v+15a+power+supply) |
   
 <br>
   
