@@ -14,8 +14,8 @@ Whereas the X axis and the Z axis each have dedicated stepper motors, the Y axis
 * **Model** = 23-305-DS8A
 * **Size** = NEMA 23
 * **Torque rating**
-  * 305 oz-in bipolar (this is how we've wired them up)
-  * 425 oz-in unipolar
+  * 425 oz-in bipolar (this is how we've wired them up)
+  * 305 oz-in unipolar
 * **Voltage** = 4.2V
 * **Current rating** (per phase)
   * 2.12A bipolar
