@@ -54,7 +54,7 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 | **TB5** and **TB6** | Total of 48 general purpose I/O pins for use with endstops, relays, lighting and more. <br>_See page 8 of the manual for details._ |
 
 ### Implementation notes
-[TODO create a diagram of 7i76 with pins we are using]
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA-7i76-pin-mapping.jpg"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA-7i76-pin-mapping.jpg" /></a>
 
 #### TB1 - field (external) power
 | Pin | Connected to |
