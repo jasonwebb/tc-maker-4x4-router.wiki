@@ -25,8 +25,8 @@ The MESA 5i25 is a high-performance expansion card inside of the host machine PC
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=55)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%205i25%20manual.pdf) from _/docs/electronics_
-* [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronics/MESA%205i25%20-%20support%20software.zip) from _/software/electronics_
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/docs/electronic-control-system-linuxcnc/MESA%205i25%20manual.pdf) from _/docs/electronic-control-system-linuxcnc_
+* [Download the support software](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/software/electronic-control-system-linuxcnc/MESA%205i25%20-%20support%20software.zip) from _/software/electronic-control-system-linuxcnc_
   
 <br>
   
@@ -54,7 +54,7 @@ Nearly all of the DB25's pins are broken out directly to screw terminals for eas
 | **TB5** and **TB6** | Total of 48 general purpose I/O pins for use with endstops, relays, lighting and more. <br>_See page 8 of the manual for details._ |
 
 ### Implementation notes
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA-7i76-pin-mapping.jpg"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA-7i76-pin-mapping.jpg" /></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA%207i76%20pin%20mapping.jpg"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electronic-control-system-linuxcnc/MESA%207i76%20pin%20mapping.jpg" /></a>
 
 #### TB1 - field (external) power
 | Pin | Connected to |
@@ -125,7 +125,7 @@ _Not used_
 
 ### Useful links
 * [Visit the product page](http://store.mesanet.com/index.php?route=product/product&product_id=119)
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/MESA%207i76%20manual.pdf) from _/docs/electronics_
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/docs/electronic-control-system-linuxcnc/MESA%207i76%20manual.pdf) from _/docs/electronic-control-system-linuxcnc_
   
 <br>
   
@@ -137,7 +137,7 @@ Whereas it is the job of the 5i25 PCI card inside of the PC to generate these lo
 > **NOTE:** The Rev1 version of this board is no longer being manufactured, and documentation is scarce. Be prepared to do some sleuthing if you need additional insight beyond what is provided here!
 
 ### Features
-* [DC chopper drive](https://en.wikipedia.org/wiki/Chopper_(electronics)) control of up to 4 unipolar steppers.
+* [DC chopper drive](https://en.wikipedia.org/wiki/Chopper_(electronics)) control of up to 4 unipolar or bipolar stepper motors.
 * Accepts step/dir signals for direct control of motors.
 * Accepts 5, 6, or 8 wire stepper motors. 4 wire motors are not compatible.
 * Adjusts current to 50% when idle for 10 seconds (time delay is adjustable).
@@ -150,7 +150,7 @@ Whereas it is the job of the 5i25 PCI card inside of the PC to generate these lo
 * **Microstepping** = 1/1, 1/2, 1/4, 1/8, and 1/16
 
 ### Useful links
-* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf) from _/docs/electronics_
+* [Download the manual](https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/docs/electronic-control-system-linuxcnc/HobbyCNC%20PRO%20Rev1%20Chopper%20Driver%20Board%20Kit.pdf) from _/docs/electronic-control-system-linuxcnc_
 
 ### Enclosure
 
