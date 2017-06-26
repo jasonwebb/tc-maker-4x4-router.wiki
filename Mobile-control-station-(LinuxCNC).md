@@ -1,4 +1,4 @@
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/mobile-control-station-layout.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/mobile-control-station-layout.png" /></a>
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/media/mobile-control-station-linuxcnc/Mobile%20control%20station%20layout.png"><img src="https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/media/mobile-control-station-linuxcnc/Mobile%20control%20station%20layout.png" /></a>
 
 The mobile control station contains all of the electronics and hardware necessary to run the CNC machine, all while keeping the contents clean and cool with active filtration and ventilation. It contains the following:
 
@@ -12,7 +12,7 @@ The mobile control station contains all of the electronics and hardware necessar
 <br>
   
 ## Interconnect panel
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/interconnect-panel.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mobile-control-station-linuxcnc/interconnect-panel.png" /></a>
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/media/mobile-control-station-linuxcnc/Interconnect%20panel.png"><img src="https://github.com/jasonwebb/tc-maker-4x4-router/raw/master/media/mobile-control-station-linuxcnc/Interconnect%20panel.png" /></a>
 
 For the control station to be truly mobile, every connection to external components like the stepper motors, endstops and spindle are broken out to various panels and outlets for easy plugging and unplugging.
 
