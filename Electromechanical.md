@@ -28,7 +28,7 @@ We are wiring the stepper motors in **bi-polar** configuration, which involves t
 
 For these motors this means tying together the yellow and blue wires, as well as tying together the orange and black wires.
 
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electromechanical/stepper-motor-db9-schema.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electromechanical/stepper-motor-db9-schema.png"></a>
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electromechanical/Stepper%20motor%20DB9%20wiring%20schema.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/electromechanical/Stepper%20motor%20DB9%20wiring%20schema.png"></a>
 
 | Color | Phase | DB9 pin |
 |:---   |:---   |:---      |
@@ -43,7 +43,7 @@ For these motors this means tying together the yellow and blue wires, as well as
 
 ### Useful links
 * [Visit the product page](https://hobbycnc.com/product/305-oz-in-stepper-motor-copy/)
-* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electronics/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from _/docs/electronics_
+* [Download the datasheet](https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/docs/electromechanical/Stepper%20motor%20(23-305-DS8A)%20datasheet.pdf) from _/docs/electronics_
 * Visit the ["Mechanical" page](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical-system) to read about how the motors work with the kinematics system
   
 <br>
