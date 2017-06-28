@@ -23,3 +23,9 @@ _[TODO: add isolated CAD image of Z axis assembly]_
 * **Endstops** = min only
 * **Leadscrew pitch** = ???
 * **Leadscrew diameter** = ???
+
+## Frame
+_[TODO: add isolated CAD image of frame]_
+
+## Spoilboard
+_[TODO: add isolated CAD image of spoilboard]_
