@@ -1,0 +1,1 @@
+_[TODO: add content for how to setup the physical machine, checking for any maintenance issues along the way. Checking cables, clearing debris, etc]_
