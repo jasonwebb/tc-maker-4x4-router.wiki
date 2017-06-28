@@ -1,11 +1,9 @@
-> **DISCLAIMER!** This section is not intended to be complete guide to 2D/3D design or CAM, but rather a compilation of quality resources and knowledge specific to the CNC machine itself. The world of CAD/CAM can be a nightmarish rabbit-hole, but if you stay focused on your project(s) and buddy up with an experienced, friendly TC Maker member you can get stuff done easier than you'd think!
-  
-<br>
+<p align="center">
+  <em>Quick links</em><br>
+  <a href="#cad">CAD</a> - <a href="#cam">CAM</a>
+</p>
 
-_Quick links:_
-* [CAD - what is it, and what are your options](#CAD)
-* [CAM - what is it, and what are your options](#CAM)
-* Post-processing your G-code for LinuxCNC / EMC2
+> **DISCLAIMER!** This section is not intended to be complete guide to 2D/3D design or CAM, but rather a compilation of quality resources and knowledge specific to the CNC machine itself. The world of CAD/CAM can be a nightmarish rabbit-hole, but if you stay focused on your project(s) and buddy up with an experienced, friendly TC Maker member you can get stuff done easier than you'd think!
   
 <br>
   
@@ -19,9 +17,9 @@ _Quick links:_
 
 ### Tips
 
-1. Make sure your design is no larger than the X/Y size of the machine.
+1. Make sure your design is no larger than the X/Y/Z size of the machine. Give yourself a bit of extra space on all sides so you have time to hit the E-stop if things go bad.
 2. Think ahead to how you plan to secure your workpiece to the spoilboard, and make sure you have enough extra room in your design for clamps, plastic nails, or other fixturing tools.
-3. If you want to use a piece of software that you haven't seen many people use for CNC work, try making a very simple design (like just a line or circle), running it through CAM and cutting it out using the machine. Not every program outputs designs the same way, even if they have the same file extension!
+3. If you want to use a piece of software that you haven't seen many people use for CNC work, test it out with your CAM program before you invest too much effort in it.
 
 ### 2D software
 Just about any program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
@@ -33,14 +31,17 @@ Just about any program that can output in the vanilla SVG or DXF format can work
 * Easel _(web-based)_
 
 ### 3D software
+Whichever program you choose to use for 3D modeling should be capable outputting manifold (watertight), well-formed STL or OBJ models.
 
 * Fusion 360 **(recommended)**
 * Tinkercad _(web-based)_
+* Onshape _(web-based)_
+* FreeCAD
 * OpenSCAD
-* HeeksCNC
 * Blender - tricky to get units and file format correct, but very powerful for organic modelling!
 * Rhino **($$$)**
 * Sketchup is **NOT** recommended, as it does not do a good job of exporting 3D models for use elsewhere.
+* Meshmixer
   
 <br>
   
@@ -51,9 +52,15 @@ In production environments CAM is taken extremely seriously and can cost many th
 
 However TC Maker is not a production environment, so we don't need to as obsessed with efficiency. This means that we have a lot more (and cheaper) software options available. Though this is a bit of a double-edged sword - for every free, easy-to-use CAM package there are likely dozens that are pretty unpleasant to use and require a huge amount of overly-specific knowledge.
 
+### Tips
+1. Tabs are your friend! Use them whenever you can to prevent loose parts from flying across the room or worse, damaging the machine.
+2. Don't get too ambitious with speeds, feeds and cut depths. This is not a production-quality machine, so don't push it like one.
+
 ### 2D software
 
 * GcodeTools for Inkscape
+* Easel _(web-based)_
+* Makercam _(web-based)_
 
 ### 3D software
 
