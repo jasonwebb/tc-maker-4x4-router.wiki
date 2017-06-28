@@ -32,4 +32,12 @@
 | [Electronic control system (LinuxCNC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)) | Controller board, breakout board(s), and HobbyCNC stepper motor driver |
 | [Host machine (PC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC)) | Login information, PC hardware specifications, operating system and introduction to host software. |
 | [Mobile control station (LinuxCNC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mobile-control-station-(LinuxCNC)) | Wooden box being built to securely house all of the "brains" (and some of the "guts") of the CNC, including the PC, driver boards, coolant pump (and reservoir). |
-| [Using LinuxCNC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Using-LinuxCNC) | A guide to using the software loaded on the host machine PC that allows for direct operation of CNC machine. |
+
+### Running a job 
+
+| Section | Topics covered |
+|:---     |:---            |
+| [CAD/CAM workflow notes](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/CAD-and-CAM-workflow-notes) | Basic information about CAD and CAM packages, with important notes specific to preparing designs for LinuxCNC |
+| [Running a job - machine setup and checks](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job:-machine-setup-and-checks) | How to make sure the machine is ready to use. Includes basic preventative maintenance and making sure that the mobile control station is all connected and powered up. |
+| [Running a job - securing workpieces to the spoilboard](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job:-securing-workpieces-to-the-spoilboard) | Methods for properly (and improperly) attaching workpieces to the spoilboard. |
+| [Running a job - using LinuxCNC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job:-using-LinuxCNC) | How to operate the host machine software in order to interact with the machine. Manual positioning using jogging, loading and running G-code, and more. |
