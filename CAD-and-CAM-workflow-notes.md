@@ -24,9 +24,9 @@
 ### 2D software
 Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
 
-* Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) **($$$)**
-* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview)
-* [Illustrator](http://www.adobe.com/products/illustrator.html) **($$$)**
+* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
+* [Illustrator](http://www.adobe.com/products/illustrator.html) ($$$)
+* Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) ($$$)
 * [Inkscape](https://inkscape.org/en/)
 * [Easel](http://easel.inventables.com) _(web-based)_
 * [MakerCAM](http://www.makercam.com/) _(web-based)_
@@ -39,7 +39,7 @@ Whichever program you choose to use for 3D modeling should be capable outputting
 * [Onshape](https://www.tinkercad.com/) _(web-based)_
 * [OpenSCAD](http://www.openscad.org/)
 * [Blender](https://www.blender.org/) - tricky to get units and file format correct, but very powerful for organic modelling!
-* [Rhinoceros](https://www.rhino3d.com/) **($$$)** - add [Grasshopper](http://www.grasshopper3d.com/) for extra awesomeness!
+* [Rhinoceros](https://www.rhino3d.com/) ($$$) - add [Grasshopper](http://www.grasshopper3d.com/) for extra awesomeness!
 * [Meshmixer](http://www.meshmixer.com/)
 * Sketchup is **NOT** recommended, as it does not do a good job of exporting 3D models for use elsewhere.
 
@@ -67,6 +67,6 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 ### 2D and 3D software
 
 * [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
-* [MeshCAM](http://www.grzsoftware.com/) **($$$)**
-* Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) **($$$)**
-* [CamBam](http://www.cambam.info/) **($$$)**
+* [MeshCAM](http://www.grzsoftware.com/) ($$$)
+* Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) ($$$)
+* [CamBam](http://www.cambam.info/) ($$$)
