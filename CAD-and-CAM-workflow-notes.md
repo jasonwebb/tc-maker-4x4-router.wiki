@@ -48,7 +48,7 @@ Industry-level 3D modeling and animation packages like Maya, 3DSMax, and Cinema4
 <br>
   
 ## CAM
-[Computer-aided manufacturing](https://en.wikipedia.org/wiki/Computer-aided_manufacturing) (CAM) is a piece of software that takes as input either a 2D or 3D design file (made in a CAD program) and generates **toolpaths** for the machine to follow in order to carve that design into or out of a piece of material (called "stock").
+[Computer-aided manufacturing](https://en.wikipedia.org/wiki/Computer-aided_manufacturing) (CAM) is a piece of software that takes as input either a 2D or 3D design file (made in a CAD program) and generates **toolpaths** (G-code) for the machine to follow in order to carve that design into or out of a piece of material (called "stock").
 
 In production environments CAM is taken extremely seriously and can cost many thousands of dollars and take a very long time to learn how to do well. The more efficient the toolpaths, the more parts you can produce per hour, which means more profit.
 
@@ -70,3 +70,8 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 * [MeshCAM](http://www.grzsoftware.com/) ($$$)
 * Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) ($$$)
 * [CamBam](http://www.cambam.info/) ($$$)
+
+### Post-processing notes
+A [post processor](https://en.wikipedia.org/wiki/Post_processor) is a piece of software that alters the initial raw G-code created by the CAM software by adding any proprietary codes or formatting that your particular CNC machine expects. Most of the time this functionality is built into whatever CAM program you are using, but its good to be aware of this step.
+
+Regardless of the CAM package you choose, try to make sure that the G-code you end up with is in the **LinuxCNC** or **EMC2** format. If you don't know, that's OK - you can simulate the G-code on the CNC machine's computer before trying to run it!
