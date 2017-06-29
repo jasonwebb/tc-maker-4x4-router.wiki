@@ -19,29 +19,31 @@
 
 1. Make sure your design is no larger than the X/Y/Z size of the machine. Give yourself a bit of extra space on all sides so you have time to hit the E-stop if things go bad.
 2. Think ahead to how you plan to secure your workpiece to the spoilboard, and make sure you have enough extra room in your design for clamps, plastic nails, or other fixturing tools.
-3. If you want to use a piece of software that you haven't seen many people use for CNC work, test it out with your CAM program before you invest too much effort in it.
+3. If you want to use a piece of CAD software that you haven't seen many people use for CNC work, test it out with your CAM program before you invest too much effort in it.
 
 ### 2D software
-Just about any program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
+Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
 
-* Inkscape
-* Fusion 360
-* Illustrator **($$$)**
-* Makercam _(web-based)_
-* Easel _(web-based)_
+* Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) **($$$)**
+* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview)
+* [Illustrator](http://www.adobe.com/products/illustrator.html) **($$$)**
+* [Inkscape](https://inkscape.org/en/)
+* [Easel](http://easel.inventables.com) _(web-based)_
+* [MakerCAM](http://www.makercam.com/) _(web-based)_
 
 ### 3D software
 Whichever program you choose to use for 3D modeling should be capable outputting manifold (watertight), well-formed STL or OBJ models.
 
-* Fusion 360 **(recommended)**
-* Tinkercad _(web-based)_
-* Onshape _(web-based)_
-* FreeCAD
-* OpenSCAD
-* Blender - tricky to get units and file format correct, but very powerful for organic modelling!
-* Rhino **($$$)**
+* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
+* [Tinkercad](https://www.tinkercad.com/) _(web-based)_
+* [Onshape](https://www.tinkercad.com/) _(web-based)_
+* [OpenSCAD](http://www.openscad.org/)
+* [Blender](https://www.blender.org/) - tricky to get units and file format correct, but very powerful for organic modelling!
+* [Rhinoceros](https://www.rhino3d.com/) **($$$)** - add [Grasshopper](http://www.grasshopper3d.com/) for extra awesomeness!
+* [Meshmixer](http://www.meshmixer.com/)
 * Sketchup is **NOT** recommended, as it does not do a good job of exporting 3D models for use elsewhere.
-* Meshmixer
+
+Industry-level 3D modeling and animation packages like Maya, 3DSMax, and Cinema4D might also be used, but tend to do a bad job of exporting well-formed manifold meshes necessary for fabrication.
   
 <br>
   
@@ -56,12 +58,15 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 1. Tabs are your friend! Use them whenever you can to prevent loose parts from flying across the room or worse, damaging the machine.
 2. Don't get too ambitious with speeds, feeds and cut depths. This is not a production-quality machine, so don't push it like one.
 
-### 2D software
+### 2D-only software
 
-* GcodeTools for Inkscape
-* Easel _(web-based)_
-* Makercam _(web-based)_
+* [gcodetools for Inkscape](https://github.com/cnc-club/gcodetools)
+* [Easel](http://easel.inventables.com) _(web-based)_
+* [MakerCAM](http://www.makercam.com/) _(web-based)_
 
-### 3D software
+### 2D and 3D software
 
-* Fusion 360 **(recommended)**
+* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
+* [MeshCAM](http://www.grzsoftware.com/) **($$$)**
+* Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) **($$$)**
+* [CamBam](http://www.cambam.info/) **($$$)**
