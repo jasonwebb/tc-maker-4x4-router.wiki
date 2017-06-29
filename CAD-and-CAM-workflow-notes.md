@@ -35,7 +35,7 @@ _Quick links_
 ### 2D software
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"></a>Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
 
-* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
+* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview)
 * [Illustrator](http://www.adobe.com/products/illustrator.html) ($$$)
 * Vectric [Cut2D](http://www.vectric.com/products/cut2d.html) or [VCarve](http://www.vectric.com/products/vcarve.htm) ($$$)
 * [Inkscape](https://inkscape.org/en/)
