@@ -43,7 +43,7 @@ _Quick links_
 * [MakerCAM](http://www.makercam.com/) _(web-based)_
 
 ### 3D software
-<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/guides/Fusion%20360%20-%203D.png"><img width="250" align="right" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/guides/Fusion%20360%20-%203D.png"></a>Whichever program you choose to use for 3D modeling should be capable outputting manifold (watertight), well-formed STL or OBJ models.
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%203D.png"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%203D.png"></a>Whichever program you choose to use for 3D modeling should be capable outputting manifold (watertight), well-formed STL or OBJ models.
 
 * [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
 * [Tinkercad](https://www.tinkercad.com/) _(web-based)_
