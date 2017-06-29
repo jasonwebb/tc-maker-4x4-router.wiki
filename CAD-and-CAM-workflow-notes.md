@@ -83,6 +83,7 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
  <tr>
   <th>Category</th>
   <th>Parameters</th>
+  <th>Notes</th>
  </tr>
  <tr>
   <td>Wood</td>
@@ -99,12 +100,18 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
      <td></td>
     </tr>
     <tr>
+     <td>MDF</td>
+     <td></td>
+     <td></td>
+    </tr>
+    <tr>
      <td>Hardwood</td>
      <td></td>
      <td></td>
     </tr>
    </table>
   </td>
+  <td>Too slow and the wood will get burned.<br><br>Too hot and the bit can heat up and weaken, even break, over time.</td>
  </tr>
  <tr>
   <td>Plastic</td>
@@ -127,6 +134,7 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
     </tr>
    </table>
   </td>
+  <td></td>
  </tr>
  <tr>
   <td>Foams</td>
@@ -149,6 +157,7 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
     </tr>
    </table>
   </td>
+  <td></td>
  </tr>
 </table>
 
