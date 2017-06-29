@@ -1,8 +1,16 @@
-<p align="center">
-  <em>Quick links</em><br>
-  <a href="#cad">CAD</a> - <a href="#cam">CAM</a>
-</p>
-
+_Quick links_
+* [CAD](#cad)
+  * [Tips](#tips)
+  * [2D software](#2d-software)
+  * [3D software](#3d-software)
+* [CAM](#cam)
+  * [Tips](#tips-1)
+  * [2D-only software](#2d-only-software)
+  * [2D and 3D software](#2d-and-3d-software)
+  * [Post processing notes](#post-processing-notes)
+  
+<br>
+  
 > **DISCLAIMER!** This section is not intended to be complete guide to 2D/3D design or CAM, but rather a compilation of quality resources and knowledge specific to the CNC machine itself. The world of CAD/CAM can be a nightmarish rabbit-hole, but if you stay focused on your project(s) and buddy up with an experienced, friendly TC Maker member you can get stuff done easier than you'd think!
   
 <br>
@@ -20,6 +28,7 @@
 1. Make sure your design is no larger than the X/Y/Z size of the machine. Give yourself a bit of extra space on all sides so you have time to hit the E-stop if things go bad.
 2. Think ahead to how you plan to secure your workpiece to the spoilboard, and make sure you have enough extra room in your design for clamps, plastic nails, or other fixturing tools.
 3. If you want to use a piece of CAD software that you haven't seen many people use for CNC work, test it out with your CAM program before you invest too much effort in it.
+4. Always consider the size of the end mill(s) / router bit(s) you plan to use to fabricate your part while you are designing. Is there enough space for it to get in there and move around?
 
 ### 2D software
 Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
