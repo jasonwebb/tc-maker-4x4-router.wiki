@@ -18,7 +18,7 @@ _Quick links_
 <br>
   
 ## CAD
-[Computer-aided design](https://en.wikipedia.org/wiki/Computer-aided_design) (CAD) is a piece of software that allows you to create 2D designs or 3D models that accurately represent the thing you want to create. Different programs are appropriate for different types of objects, though there are some general classifications of modelling that 
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAD.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAD.png"></a>[Computer-aided design](https://en.wikipedia.org/wiki/Computer-aided_design) (CAD) is a piece of software that allows you to create 2D designs or 3D models that accurately represent the thing you want to create. Different programs are appropriate for different types of objects, though there are some general classifications of modelling that 
 
 * __Parametric__ modelling involves explicitly defining dimensions and relationships for geometry, allowing you to affect design features just by changing variables. The full history of the creation process is recorded and available at any time, allowing you to make important changes at any time. Tools like Fusion 360, Autocad are parametric modelers.
 * __Direct__ modelling involves creating models by building directly upon previous steps. Each change you make is directly integrated into whatever you were building on top of, effectively making these changes more or less permanent. Tools like Sketchup and Tinkercad are direct modelers.
@@ -33,7 +33,7 @@ _Quick links_
 4. Always consider the size of the end mill(s) / router bit(s) you plan to use to fabricate your part while you are designing. Is there enough space for it to get in there and move around?
 
 ### 2D software
-Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"></a>Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
 
 * [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
 * [Illustrator](http://www.adobe.com/products/illustrator.html) ($$$)
@@ -43,7 +43,7 @@ Just about any vector art program that can output in the vanilla SVG or DXF form
 * [MakerCAM](http://www.makercam.com/) _(web-based)_
 
 ### 3D software
-Whichever program you choose to use for 3D modeling should be capable outputting manifold (watertight), well-formed STL or OBJ models.
+<a href="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/guides/Fusion%20360%20-%203D.png"><img width="250" align="right" src="https://github.com/jasonwebb/tc-maker-4x4-router/blob/master/media/guides/Fusion%20360%20-%203D.png"></a>Whichever program you choose to use for 3D modeling should be capable outputting manifold (watertight), well-formed STL or OBJ models.
 
 * [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) **(recommended)**
 * [Tinkercad](https://www.tinkercad.com/) _(web-based)_
@@ -65,7 +65,7 @@ Industry-level 3D modeling and animation packages like Maya, 3DSMax, and Cinema4
 <br>
   
 ## CAM
-[Computer-aided manufacturing](https://en.wikipedia.org/wiki/Computer-aided_manufacturing) (CAM) is a piece of software that takes as input either a 2D or 3D design file (made in a CAD program) and generates **toolpaths** (G-code) for the machine to follow in order to carve that design into or out of a piece of material (called "stock").
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAM.gif"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAM.gif"></a>[Computer-aided manufacturing](https://en.wikipedia.org/wiki/Computer-aided_manufacturing) (CAM) is a piece of software that takes as input either a 2D or 3D design file (made in a CAD program) and generates **toolpaths** (G-code) for the machine to follow in order to carve that design into or out of a piece of material (called "stock").
 
 In production environments CAM is taken extremely seriously and can cost many thousands of dollars and take a very long time to learn how to do well. The more efficient the toolpaths, the more parts you can produce per hour, which means more profit.
 
