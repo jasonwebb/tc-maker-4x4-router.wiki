@@ -6,6 +6,7 @@ _Quick links_
   * [Learning](#learning)
 * [CAM](#cam)
   * [Tips](#tips-1)
+  * [Speeds and feeds](#speeds-and-feeds)
   * [2D-only software](#2d-only-software)
   * [2D and 3D software](#2d-and-3d-software)
   * [Post processing notes](#post-processing-notes)
@@ -74,6 +75,82 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 ### Tips
 1. Tabs are your friend! Use them whenever you can to prevent loose parts from flying across the room or worse, damaging the machine.
 2. Don't get too ambitious with speeds, feeds and cut depths. This is not a production-quality machine, so don't push it like one.
+
+### Speeds and feeds
+_[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
+
+<table>
+ <tr>
+  <th>Category</th>
+  <th>Parameters</th>
+ </tr>
+ <tr>
+  <td>Wood</td>
+  <td>
+   <table>
+    <tr>
+     <th>Material</th>
+     <th>Max feedrate</th>
+     <th>Max speed</th>
+    </tr>
+    <tr>
+     <td>Plywood</td>
+     <td></td>
+     <td></td>
+    </tr>
+    <tr>
+     <td>Hardwood</td>
+     <td></td>
+     <td></td>
+    </tr>
+   </table>
+  </td>
+ </tr>
+ <tr>
+  <td>Plastic</td>
+  <td>
+   <table>
+    <tr>
+     <th>Material</th>
+     <th>Max feedrate</th>
+     <th>Max speed</th>
+    </tr>
+    <tr>
+     <td>HDPE</td>
+     <td></td>
+     <td></td>
+    </tr>
+    <tr>
+     <td>Acrylic</td>
+     <td></td>
+     <td></td>
+    </tr>
+   </table>
+  </td>
+ </tr>
+ <tr>
+  <td>Foams</td>
+  <td>
+   <table>
+    <tr>
+     <th>Material</th>
+     <th>Max feedrate</th>
+     <th>Max speed</th>
+    </tr>
+    <tr>
+     <td>Pink/blue insulation</td>
+     <td></td>
+     <td></td>
+    </tr>
+    <tr>
+     <td>Machining foam</td>
+     <td></td>
+     <td></td>
+    </tr>
+   </table>
+  </td>
+ </tr>
+</table>
 
 ### 2D-only software
 
