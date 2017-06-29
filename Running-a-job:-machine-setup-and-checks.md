@@ -1,6 +1,13 @@
-Before working on the computer and software side of things, or even securing your workpiece to the spoilboard, let's first make sure that the machine is in good condition and that all the electronics are still working as intended. This machine is very hacky and temperamental, so you can never really be sure that everything is OK without taking a look yourself. You wouldn't want to have your job fail halfway through due to something you didn't take a minute to look at!
+<p align="center">
+  <em>Quick links</em><br>
+  <a href="#mechanical">Mechanical</a> - <a href="#spindle-setup">Spindle setup</a> - <a href="#mobile-control-station-and-electronics">Mobile control station and electronics</a>
+</p>
 
-Please run through this checklist of tasks Also, in order to keep the machine running for the community as long as possible, please run this checklist before running any job on the machine. Since we don't have a dedicated maintenance tech we all need to do our part to identify and prevent problems from getting out of hand. 
+Before working on the computer and software side of things, or even securing your workpiece to the spoilboard, let's first make sure that the machine is in good condition and that all the electronics are still working as intended. 
+
+This machine is very hacky and temperamental, so you can never really be sure that everything is OK without taking a look yourself. You wouldn't want to have your job fail halfway through due to something you didn't take a minute to look at!
+
+> In order to keep the machine running for the community as long as possible, please run this checklist before running any job on the machine. Since we don't have a dedicated maintenance tech we all need to do our part to identify and prevent problems from getting out of hand. 
   
 <br>
 
