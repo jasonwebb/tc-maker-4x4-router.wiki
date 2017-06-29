@@ -3,11 +3,13 @@ _Quick links_
   * [Tips](#tips)
   * [2D software](#2d-software)
   * [3D software](#3d-software)
+  * [Learning](#learning)
 * [CAM](#cam)
   * [Tips](#tips-1)
   * [2D-only software](#2d-only-software)
   * [2D and 3D software](#2d-and-3d-software)
   * [Post processing notes](#post-processing-notes)
+  * [Learning](#learning-1)
   
 <br>
   
@@ -53,6 +55,12 @@ Whichever program you choose to use for 3D modeling should be capable outputting
 * Sketchup is **NOT** recommended, as it does not do a good job of exporting 3D models for use elsewhere.
 
 Industry-level 3D modeling and animation packages like Maya, 3DSMax, and Cinema4D might also be used, but tend to do a bad job of exporting well-formed manifold meshes necessary for fabrication.
+
+### Learning
+
+| Program | Tutorial |
+|:---     |:---      |
+| Fusion 360 | [Learn Fusion 360 in 60 Minutes](http://help.autodesk.com/view/fusion360/ENU/) |
   
 <br>
   
@@ -84,3 +92,9 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 A [post processor](https://en.wikipedia.org/wiki/Post_processor) is a piece of software that alters the initial raw G-code created by the CAM software by adding any proprietary codes or formatting that your particular CNC machine expects. Most of the time this functionality is built into whatever CAM program you are using, but its good to be aware of this step.
 
 Regardless of the CAM package you choose, try to make sure that the G-code you end up with is in the **LinuxCNC** or **EMC2** format. If you don't know, that's OK - you can simulate the G-code on the CNC machine's computer before trying to run it!
+
+### Learning 
+
+| Program | Tutorial |
+|:---     |:---      |
+| Fusion 360 | - [Overview of Fusion 360 for CNC Routers (Chair Design)](https://www.youtube.com/watch?v=p4MB0HhkA5M) <br>- [CNC Router with Fusion 360, Bookshelf Tutorial](https://www.youtube.com/watch?v=VZU_Jpyyc5M) |
