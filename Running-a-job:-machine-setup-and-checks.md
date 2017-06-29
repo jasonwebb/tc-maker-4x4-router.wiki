@@ -14,6 +14,11 @@ Please run through this checklist of tasks Also, in order to keep the machine ru
   
 <br>
   
+## Spindle setup
+_[TODO: how to install a different end mill and collet]_
+  
+<br>
+  
 ## Mobile control station and electronics
 1. Check that all **stepper motors** cables are firmly plugged in to the appropriate connectors on the interconnect panel.
 2. Check that all **endstops** cables are fully plugged in to the appropriate connectors on interconnect panel.
