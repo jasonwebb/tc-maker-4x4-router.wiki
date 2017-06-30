@@ -6,7 +6,7 @@
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Full%20machine.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Full%20machine.png"></a>
 
 ## X axis
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/X%20axis%20-%20isolated.png"><img width="350" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/X%20axis%20-%20isolated.png"></a>_[TODO: add isolated CAD image of X axis assembly]_
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/X%20axis%20-%20isolated.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/X%20axis%20-%20isolated.png"></a>_[TODO: add isolated CAD image of X axis assembly]_
 
 * **Max travel** = ???
 * **Endstops** = min and max
@@ -20,7 +20,7 @@
 <br>
   
 ## Y axis
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Y%20axis%20-%20isolated.png"><img width="350" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Y%20axis%20-%20isolated.png"></a>_[TODO: add isolated CAD image of Y axis assembly]_
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Y%20axes%20-%20isolated.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Y%20axes%20-%20isolated.png"></a>_[TODO: add isolated CAD image of Y axis assembly]_
 
 * **Max travel** = ???
 * **Endstops** = min and max on both sides
@@ -29,7 +29,7 @@
 <br>
   
 ## Z axis
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Z%20axis%20-%20isolated.png"><img width="350" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Z%20axis%20-%20isolated.png"></a>_[TODO: add isolated CAD image of Z axis assembly]_
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Z%20axis%20-%20isolated.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Z%20axis%20-%20isolated.png"></a>_[TODO: add isolated CAD image of Z axis assembly]_
 
 * **Max travel** = ???
 * **Endstops** = min only
@@ -38,4 +38,4 @@
 <br>
   
 ## Spoilboard
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Spoilboard%20-%20isolated.png"><img width="350" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Spoilboard%20-%20isolated.png"></a>_[TODO: add isolated CAD image of spoilboard]_
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Spoilboard%20-%20isolated.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Spoilboard%20-%20isolated.png"></a>_[TODO: add isolated CAD image of spoilboard]_
