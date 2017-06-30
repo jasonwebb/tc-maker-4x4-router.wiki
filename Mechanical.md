@@ -5,6 +5,10 @@
 
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Full%20machine.png"><img src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/Full%20machine.png"></a>
 
+<p align="center">Explore the complete CAD model at <a href="http://a360.co/2sqlux0">http://a360.co/2sqlux0</a></p>
+  
+<br>
+  
 ## X axis
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/X%20axis%20-%20isolated.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/mechanical/X%20axis%20-%20isolated.png"></a>_[TODO: add isolated CAD image of X axis assembly]_
 
