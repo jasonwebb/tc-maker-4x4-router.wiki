@@ -19,12 +19,9 @@ _Quick links_
 <br>
   
 ## CAD
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAD.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAD.png"></a>[Computer-aided design](https://en.wikipedia.org/wiki/Computer-aided_design) (CAD) is a piece of software that allows you to create 2D designs or 3D models that accurately represent the thing you want to create. Different programs are appropriate for different types of objects, though there are some general classifications of modelling that 
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAD.png"><img width="300" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%20CAD.png"></a>[Computer-aided design](https://en.wikipedia.org/wiki/Computer-aided_design) (CAD) is a piece of software that allows you to create 2D designs or 3D models that accurately represent the thing you want to create. Different programs are appropriate for different types of objects, so don't be afraid to try out more than one and see what works for you!
 
-* __Parametric__ modelling involves explicitly defining dimensions and relationships for geometry, allowing you to affect design features just by changing variables. The full history of the creation process is recorded and available at any time, allowing you to make important changes at any time. Tools like Fusion 360, Autocad are parametric modelers.
-* __Direct__ modelling involves creating models by building directly upon previous steps. Each change you make is directly integrated into whatever you were building on top of, effectively making these changes more or less permanent. Tools like Sketchup and Tinkercad are direct modelers.
-* __Organic__ or __freeform__ modelling involves using more life-like processes to create highly expressive models in similar to how we would work with physical media like clay or wet sand. Dimensional accuracy and manufacturability are less emphasized than aesthetics. Tools like ZBrush and Meshmixer are organic modelers, though more traditional CAD packages (like Fusion 360, Solidworks, and Blender) are incorporating some freeform modelling techniques.
-
+> **Fusion 360** is recommended for new users due to its integrated CAM capabilities, which allow you to move seamlessly between design and toolpath generation without having to learn multiple programs or fuss with file format compatibility issues.
 
 ### Tips
 
@@ -34,7 +31,7 @@ _Quick links_
 4. Always consider the size of the end mill(s) / router bit(s) you plan to use to fabricate your part while you are designing. Is there enough space for it to get in there and move around?
 
 ### 2D software
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"></a>Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **version** or **flavor** of SVG/DXF that is expected by your CAM software.
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"><img width="250" align="right" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/Fusion%20360%20-%202D.png"></a>Just about any vector art program that can output in the vanilla SVG or DXF format can work for CNC. However, some low-end design software (like Inkscape) can sometimes do a bad job of exporting with the right **flavor** of SVG/DXF that is expected by your CAM software, so be sure to try a test design before doing too much real work.
 
 * [Fusion 360](https://www.autodesk.com/products/fusion-360/overview)
 * [Illustrator](http://www.adobe.com/products/illustrator.html) ($$$)
@@ -78,6 +75,8 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 
 ### Speeds and feeds
 _[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
+
+* Become familiar with the concept of the [sweet spot](http://www.cnccookbook.com/CCCNCMillFeedsSpeedsBasics.htm)
 
 <table>
  <tr>
