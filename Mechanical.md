@@ -13,7 +13,9 @@ _[TODO: add isolated CAD image of X axis assembly]_
 * **Leadscrew** = 1/2" x ??? ACME, ??? starts
 
 ### Known issues
-* Gantry end assemblies are made of MDF and show significant signs of wear.
+* Gantry end assemblies are made of MDF and show significant signs of wear. Specifically:
+  * Bolt holes for v-wheels have been reamed out over time and are no longer circular.
+  * Compression due to threaded rods being used for rigidity have noticeably bent some parts of the assemblies inwards.
 
 ## Y axis
 _[TODO: add isolated CAD image of Y axis assembly]_
