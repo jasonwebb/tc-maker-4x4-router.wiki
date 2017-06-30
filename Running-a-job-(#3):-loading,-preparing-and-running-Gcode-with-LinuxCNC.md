@@ -3,8 +3,8 @@ _Quick links:_
 2. [Load and view your G-code](#2-load-and-view-your-g-code)
 3. [Unlock and enable the machine](#3-unlock-and-enable-the-machine)
 4. [Home all axes](#4-home-all-axes)
-5. [Jog machine to origin on workpiece](#5-jog-machine-to-origin-on-workpiece)
-6. [Align machine coordinates (X/Y) to workpiece](#6-align-machine-coordinates-xy-to-workpiece)
+5. [Jog machine to workpiece](#5-jog-machine-to-workpiece)
+6. [Align machine coordinates to workpiece](#6-align-machine-coordinates-to-workpiece)
 7. [Jog the machine around your job to check travel](#7-jog-the-machine-around-your-job-to-check-travel)
 8. [Run your job in the air to check travel](#8-run-your-job-in-the-air-to-check-travel)
 9. [Touch off Z axis to top of workpiece](#9-touch-off-z-axis-to-top-of-workpiece)
@@ -17,8 +17,8 @@ _Quick links:_
 ## 2. Load and view your G-code
 ## 3. Unlock and enable the machine
 ## 4. Home all axes
-## 5. Jog machine to origin on workpiece
-## 6. Align machine coordinates (X/Y) to workpiece
+## 5. Jog machine to workpiece
+## 6. Align machine coordinates to workpiece
 ## 7. Jog the machine around your job to check travel
 ## 8. Run your job in the air to check travel
 ## 9. Touch off Z axis to top of workpiece
