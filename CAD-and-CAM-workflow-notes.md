@@ -90,8 +90,8 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
    <table>
     <tr>
      <th>Material</th>
-     <th>Max feedrate</th>
-     <th>Max speed</th>
+     <th>Feedrate</th>
+     <th>Speed</th>
     </tr>
     <tr>
      <td>Plywood</td>
@@ -118,8 +118,8 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
    <table>
     <tr>
      <th>Material</th>
-     <th>Max feedrate</th>
-     <th>Max speed</th>
+     <th>Feedrate</th>
+     <th>Speed</th>
     </tr>
     <tr>
      <td>HDPE</td>
@@ -141,8 +141,8 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
    <table>
     <tr>
      <th>Material</th>
-     <th>Max feedrate</th>
-     <th>Max speed</th>
+     <th>Feedrate</th>
+     <th>Speed</th>
     </tr>
     <tr>
      <td>Pink/blue insulation</td>
