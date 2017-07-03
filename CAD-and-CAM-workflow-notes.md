@@ -25,9 +25,10 @@ _Quick links_
 
 ### Tips
 
-1. Make sure your design is no larger than the X/Y/Z size of the machine.
+1. Make sure your design is no larger than the [X/Y/Z size](https://github.com/jasonwebb/tc-maker-4x4-router/wiki#machine-overview) of the machine.
 2. Think ahead to how you plan to [secure your workpiece](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%232):-securing-workpieces-to-the-spoilboard) to the spoilboard, and make sure you have enough extra room in your design for clamps, plastic nails, or other fixturing tools.
 3. Always consider the size of the end mill(s) / router bit(s) you plan to use to fabricate your part while you are designing. Is there enough space for it to get in there and move around?
+4. Be aware of the [inside corner problem](http://blog.inventables.com/2014/06/learn-about-milling-inside-corner.html), and be sure to add dogbone or T-bone fillets to your design as needed.
 4. If you want to use a piece of CAD software that you haven't seen many people use for CNC work, test it out with your CAM program before you invest too much effort in it.
 
 ### 2D software
