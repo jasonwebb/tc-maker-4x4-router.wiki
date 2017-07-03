@@ -10,12 +10,16 @@ _Quick links:_
 9. [Touch off Z axis to top of workpiece](#9-touch-off-z-axis-to-top-of-workpiece)
 10. [Run your job](#10-run-your-job)
 11. [Monitoring, pausing and stopping your job](#11-monitoring-pausing-and-stopping-your-job)
-
+  
+<br>
+  
 ---
 **IMPORTANT!** Before you can successfully load and run any G-code make sure you have done the following:
-1. [Powered on and checked the machine's electronics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks)
-2. [Secured your workpiece to the spoilboard](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%232):-securing-workpieces-to-the-spoilboard)
-3. [Logged on to the host machine PC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC)#login-information)
+1. [Checked the machine for any significant mechanical problems and cleared debris](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks#mechanical)
+2. [Properly installed an appropriate end mill or router bit into the spindle](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks#spindle-setup)
+3. [Powered on and checked the machine's electronics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks#mobile-control-station-and-electronics)
+4. [Logged on to the host machine PC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC)#login-information)
+5. [Secured your workpiece to the spoilboard](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%232):-securing-workpieces-to-the-spoilboard)
 ---
   
 <br>
