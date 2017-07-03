@@ -14,7 +14,7 @@ _Quick links:_
 <br>
   
 ---
-**IMPORTANT!** Before you can successfully load and run any G-code make sure you have done the following:
+**IMPORTANT!** Before you load and run any G-code make sure you have done the following:
 1. [Checked the machine for any significant mechanical problems and cleared debris](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks#mechanical)
 2. [Properly installed an appropriate end mill or router bit into the spindle](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks#spindle-setup)
 3. [Powered on and checked the machine's electronics system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks#mobile-control-station-and-electronics)
