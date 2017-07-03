@@ -76,7 +76,7 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 ### Speeds and feeds
 _[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
 
-* Become familiar with the concept of the [sweet spot](http://www.cnccookbook.com/CCCNCMillFeedsSpeedsBasics.htm)
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"><img align="right" width="250" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"></a> * Become familiar with the concept of the [sweet spot](http://www.cnccookbook.com/CCCNCMillFeedsSpeedsBasics.htm)
 
 <table>
  <tr>
@@ -110,7 +110,10 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
     </tr>
    </table>
   </td>
-  <td>Too slow and the wood will get burned.<br><br>Too hot and the bit can heat up and weaken, even break, over time.</td>
+  <td>▪ Heat from friction can weaken, even burn up tool.<br>
+      ▪ Heat can also burn the wood - be very careful!<br>
+      ▪ Plywood and MDF can be hard on tools, so do you research.<br>
+      ▪ Good surface can be tricky due to fiber structures of wood. Look into down-cut and compression cut end mills.</td>
  </tr>
  <tr>
   <td>Plastic</td>
@@ -133,7 +136,8 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
     </tr>
    </table>
   </td>
-  <td></td>
+  <td>▪ Too much heat can melt plastics.<br>
+      ▪ Too much force can crack, splinter, or shatter plastics.</td>
  </tr>
  <tr>
   <td>Foams</td>
