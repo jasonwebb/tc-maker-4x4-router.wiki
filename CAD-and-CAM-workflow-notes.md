@@ -110,6 +110,11 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
      <td></td>
      <td></td>
     </tr>
+    <tr>
+     <td>Synthetic</td>
+     <td></td>
+     <td></td>
+    </tr>
    </table>
   </td>
   <td>▪ Heat from friction can weaken, even burn up tool.<br>
@@ -157,6 +162,29 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
     </tr>
     <tr>
      <td>Machining foam</td>
+     <td></td>
+     <td></td>
+    </tr>
+    <tr>
+     <td>High density urethane</td>
+     <td></td>
+     <td></td>
+    </tr>
+   </table>
+  </td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Other</td>
+  <td>
+   <table>
+    <tr>
+     <th>Material</th>
+     <th>Feedrate</th>
+     <th>Speed</th>
+    </tr>
+    <tr>
+     <td>Machinable wax</td>
      <td></td>
      <td></td>
     </tr>
