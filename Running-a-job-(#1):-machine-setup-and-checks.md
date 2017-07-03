@@ -35,10 +35,11 @@ _[TODO: how to install a different end mill and collet]_
 4. Plug the **dust collector** power cord into the AC outlet labelled "DC", if it is not already.
 5. Plug in the **110V power cord** that hangs out of the hole in the box.
     * The outlet fans should immediately light up blue when power is supplied.
-6. Check that the **stepper driver board** is ON, indicated by the green light on the interconnect panel.
+6. **Turn on the host machine PC** if it is not already on. The login information is [available here](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC)#login-information).
+7. Check that the **stepper driver board** is ON, indicated by the green light on the interconnect panel.
     * If the green light is not lit, flip the switch labelled "Step Drive".
     * If the light still does not come on, check that the power cord is plugged in to a working socket. Also check that the power strip inside the control box has not had its fuse tripped.
-7. Plug in the **220V power cord** hanging out of the box to the nearby 240V twist-lock outlet.
-8. Turn on the coolant pump and VFD using the toggle switch on the interconnect panel labelled "Spindle".
+8. Plug in the **220V power cord** hanging out of the box to the nearby 240V twist-lock outlet.
+9. Turn on the coolant pump and VFD using the toggle switch on the interconnect panel labelled "Spindle".
     * You should see the blue coolant begin to flow through the tubing and into the spindle.
     * Check for any coolant leaks coming from the mobile control station, the interconnect panel connectors, or the connectors on the spindle itself.
