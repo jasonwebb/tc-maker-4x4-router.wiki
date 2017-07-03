@@ -78,6 +78,9 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 ### Speeds and feeds
 _[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
 
+* **Feedrate** is the linear movement speed of the machine, measured in _inches per minute_ (IPM)
+* **Speed** is the rotational speed of the spindle, measured in _rotations per minute_ (RPM)
+
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"><img align="right" width="350" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"></a> * Become familiar with the concept of the [sweet spot](http://www.cnccookbook.com/CCCNCMillFeedsSpeedsBasics.htm)
 
 <table>
@@ -216,4 +219,4 @@ Regardless of the CAM package you choose, try to make sure that the G-code you e
 
 | Program | Tutorial |
 |:---     |:---      |
-| Fusion 360 | - [Overview of Fusion 360 for CNC Routers (Chair Design)](https://www.youtube.com/watch?v=p4MB0HhkA5M) <br>- [CNC Router with Fusion 360, Bookshelf Tutorial](https://www.youtube.com/watch?v=VZU_Jpyyc5M) |
+| Fusion 360 | ▪ [Overview of Fusion 360 for CNC Routers (Chair Design)](https://www.youtube.com/watch?v=p4MB0HhkA5M) <br>▪ [CNC Router with Fusion 360, Bookshelf Tutorial](https://www.youtube.com/watch?v=VZU_Jpyyc5M) |
