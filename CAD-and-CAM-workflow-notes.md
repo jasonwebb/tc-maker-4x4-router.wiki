@@ -71,10 +71,10 @@ In production environments CAM is taken extremely seriously and can cost many th
 However TC Maker is not a production environment, so we don't need to as obsessed with efficiency. This means that we have a lot more (and cheaper) software options available. Though this is a bit of a double-edged sword - for every free, easy-to-use CAM package there are likely dozens that are pretty unpleasant to use and require a huge amount of overly-specific knowledge.
 
 ### Tips
-1. Tabs are your friend! Use them whenever you can to prevent loose parts from flying across the room or worse, damaging the machine.
+1. [Tabs](https://www.youtube.com/watch?v=zf0KCzjNj_o) are your friend! Use them whenever you can to prevent loose parts from flying across the room or worse, damaging the machine.
 2. Don't get too ambitious with speeds, feeds and cut depths. This is not a production-quality machine, so don't push it like one.
-3. Keep the depth of each pass no larger than 1/2 the end mill diameter. For example, when using a 1/4" diameter end mill, make each pass 1/8" deep or less.
-4. Ramping into and out of cuts can significantly reduce stress on the tool and prolong it's life.
+3. Keep the depth of each pass no larger than 1/2 the diameter of the end mill. For example, when using a 1/4" diameter end mill, make each pass 1/8" deep or less.
+4. Ramping into cuts can significantly reduce stress on the tool and prolong it's life.
 
 ### Speeds and feeds
 _[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
