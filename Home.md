@@ -37,7 +37,7 @@
 
 | Section | Topics covered |
 |:---     |:---            |
-| [CAD/CAM workflow notes](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/CAD-and-CAM-workflow-notes) | Basic information about CAD and CAM packages, with important notes specific to preparing designs for LinuxCNC |
+| [CAD/CAM workflow notes](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/CAD-and-CAM-workflow-notes) | General information about CAD and CAM packages, with important specific notes on speeds and feeds and preparing designs for LinuxCNC |
 | [Running a job (#1): machine setup and checks](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks) | How to make sure the machine is ready to use. Includes basic preventative maintenance and making sure that the mobile control station is all connected and powered up. |
 | [Running a job (#2): securing workpieces to the spoilboard](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%232):-securing-workpieces-to-the-spoilboard) | Methods for properly (and improperly) attaching workpieces to the spoilboard. |
 | [Running a job (#3): loading, preparing and running Gcode with LinuxCNC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%233):-loading,-preparing-and-running-Gcode-with-LinuxCNC) | How to operate the host machine software in order to interact with the machine. Manual positioning using jogging, loading and running G-code, and more. |
