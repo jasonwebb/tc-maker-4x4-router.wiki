@@ -26,15 +26,19 @@ _Quick links:_
   
 ## 1. Launch LinuxCNC with Mesa 4x4 configuration
 
-* _Use desktop icon to launch LinuxCNC (AXIS) pre-configured with all the settings for our machine_
+Use desktop icon to launch LinuxCNC pre-configured with all the settings for our machine.
   
 <br>
   
 ## 2. Load and view your G-code
 
-* _Load your G-code file using **File > Open**_
-* _Use the mouse to fly around the toolpaths and orient the screen in a way that makes sense to you. You can also use the X/Y/Z view buttons to snap to standard views._
-* _The red dotted lines indicate the work envelope of the machine. Make sure your job is within it_ 
+Load your G-code file using **File > Open**.
+
+Once loaded, use the mouse to fly the camera around orient the screen in a way that makes sense to you. You can also use the X/Y/Z view buttons to snap to standard views.
+
+The red dotted lines indicate the work envelope of the machine.
+
+_[TODO: how to move toolpaths to arbitrary locations in the work envelope?]_
   
 <br>
   
@@ -52,7 +56,7 @@ Before the machine can understand where you want it to move to, it needs to firs
 
 Although we have the ability to home all axes at once, I recommend homing each axis individually so that you can carefully watch the movement of each axis from start to finish at your own pace.
 
-* _Start with Z axis to make sure spindle is up and out of the way of any clamps and workpieces._
+Start with Z axis to make sure spindle is up and out of the way of any clamps and workpieces._
   
   <br>
   
@@ -65,11 +69,14 @@ Although we have the ability to home all axes at once, I recommend homing each a
   
 ## 6. Align machine coordinates to workpiece
 
-Although we've physically moved the spindle to where we want our job to start, right now LinuxCNC still thinks that the coordinate 0,0 is at the very bottom left of the spoilboard. This means that if you were to hit the "Start" button to run your G-code, the machine would run all the way back there to cut out your part!
+Although we've physically moved the spindle to where we want our job to start, right now LinuxCNC still thinks that the origin (0,0) is at the very bottom left of the spoilboard. This means that if you were to hit the "Start" button to run your G-code, the machine would run all the way back there to cut out your part!
 
-To tell the machine that we want to start our job at our current location we need to use a command to tell it to treat our current location as the new 0,0 for now. This command is the G54 work offset command, and LinuxCNC provides us with a nice, visual way of doing it through the UI.
+To tell the machine that we want it to consider the current position to be the new origin we need to **touch off** each axis using the following process:
 
-In the **Machine control (F3)** tab on the left, make sure that the **X axis** is selected, then click the "Touch off" button. Hit OK on the dialog box that pops up, and you should see the screen on the right update to shift the machine's coordinate system (in red) to line up with your job. Do the same process for the Y axis. Leave the Z axis alone for now.
+* In the **Machine control (F3)** tab on the left, make sure that the **X axis** is selected
+* Click the "Touch off" button. 
+* Hit OK on the dialog box that pops up, and you should see the screen on the right update to shift the machine's coordinate system (in red) to line up with your job. 
+* Repeat this process for the Y axis, but leave the Z axis alone for now.
   
 <br>
   
