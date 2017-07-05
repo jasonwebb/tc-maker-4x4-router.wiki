@@ -7,6 +7,7 @@ _Quick links_
 * [CAM](#cam)
   * [Tips](#tips-1)
   * [Speeds and feeds](#speeds-and-feeds)
+    * [Known speeds and feeds for materials](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/CAD-and-CAM-workflow-notes#known-speeds-and-feed-for-materials)
   * [2D-only software](#2d-only-software)
   * [2D and 3D software](#2d-and-3d-software)
   * [Post processing notes](#post-processing-notes)
@@ -75,14 +76,31 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 2. Don't get too ambitious with speeds, feeds and cut depths. This is not a production-quality machine, so don't push it like one.
 3. Keep the depth of each pass no larger than 1/2 the diameter of the end mill. For example, when using a 1/4" diameter end mill, make each pass 1/8" deep or less.
 4. Ramping into cuts can significantly reduce stress on the tool and prolong it's life.
+5. Take note of where the origin is being placed. This is where you will move the spindle to when its time to run your job.
 
 ### Speeds and feeds
 _[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
 
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"><img align="right" width="350" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"></a>The topic of speeds and feeds is one of the things that makes CNC work more difficult to jump into than other digital fabrication technologies like 3D printing or laser cutting. Nonetheless, understanding the fundamental principles at work are essential to your success in using the machine with a minimal amount of frustration. Firstly, some definitions:
+
 * **Feedrate** is the linear movement speed of the machine, measured in _inches per minute_ (IPM)
 * **Speed** is the rotational speed of the spindle, measured in _rotations per minute_ (RPM)
 
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"><img align="right" width="350" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"></a> * Become familiar with the concept of the [sweet spot](http://www.cnccookbook.com/CCCNCMillFeedsSpeedsBasics.htm)
+When the feedrate and speed aren't balanced correctly, all sorts of unpleasant (and costly) things can happen, including:
+* End mills breaking (too much feedrate, too little speed).
+* End mills softening due to excess heat, causing dulling (too much speed, not enough feedrate).
+* Materials burning, melting, or even catching fire due to friction.
+
+What makes this topic so hard to teach is that every machine is different, with it's own combination of end mills, spindle, linear motion system and more. The best we can do is mindfully experiment with scrap material, then **record and share** what works for us on this particular machine. 
+
+If you'd like to learn more about this topic it is recommended that you become familiar with the concept of the [sweet spot](http://www.cnccookbook.com/CCCNCMillFeedsSpeedsBasics.htm). 
+  
+<br>
+
+#### Known speeds and feed for materials  
+<p align="center">
+<em>When you have some success with a material please contact me (Jason Webb) and let me know what feedrate and speed you used so I can share it here!</em>
+</p>
 
 <table>
  <tr>
