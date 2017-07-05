@@ -97,7 +97,7 @@ With the Z axis still all the way up, use the keyboard arrow keys to carefully j
 
 With the Z axis still all the way up, let's go ahead and do a test run of your job in the air to make extra sure that no problems will happen when the Z axis is lowered.
 
-If your G-code has any retraction movements (negative Z values) in it, for example to cut out multiple, separate shapes, you may lower the Z axis an inch or so to give it some room. Just like the X and Y axes, use the keyboard page up/down buttons to move the Z axis to where you want it, then use the Z axis "Touch off" button to set the new 0 coordinate.
+> If your G-code has any retraction movements (negative Z values) in it, for example to cut out multiple, separate shapes, you may lower the Z axis an inch or so to give it some room. Just like the X and Y axes, use the keyboard page up/down buttons to move the Z axis to where you want it, then use the Z axis "Touch off" button to set the new 0 coordinate.
 
 Hit the "Play" button to run your job, and get ready to hit the "Stop" button at any moment should anything go wrong.
   
@@ -105,7 +105,7 @@ Hit the "Play" button to run your job, and get ready to hit the "Stop" button at
   
 ## 9. Touch off Z axis to top of workpiece
 
-If running your job in the air look good, you can now align the Z axis to your workpiece by using the keyboard page up/down keys. Use a relatively large movement increment when you're far away from the workpiece, then use a much smaller increment (like 0.1in) when you are getting close.
+If running your job in the air looked good, you can now align the Z axis to your workpiece by using the keyboard page up/down keys. Use a relatively large movement increment when you're far away from the workpiece, then use a much smaller increment (like 0.1in) when you are getting close.
 
 If you need to get it really accurate, try putting a piece of paper on the workpiece and moving the Z axis downward until you can just barely move the paper between the end mill and spoilboard.
 
@@ -117,7 +117,7 @@ In the near future we will have a more precise automatic Z height probe, but for
 
 > **IMPORTANT!** Put on safety glasses and hearing protection before running your job!
 
-Check on last time for the following:
+Check one last time for the following:
 1. Blue coolant should be flowing in and out of the spindle. If not, go back to the Machine setup step.
 2. The X, Y and Z axes should all be "touched off" so that the machine knows where your workpiece is.
 
