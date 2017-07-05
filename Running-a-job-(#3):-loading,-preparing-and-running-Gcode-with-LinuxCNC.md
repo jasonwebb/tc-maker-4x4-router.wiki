@@ -26,7 +26,7 @@ _Quick links:_
   
 ## 1. Launch LinuxCNC with Mesa 4x4 configuration
 
-Use desktop icon to launch LinuxCNC pre-configured with all the settings for our machine.
+Use the "Mesa 4x4" desktop icon to launch LinuxCNC pre-configured with all the settings for our machine.
   
 <br>
   
@@ -34,11 +34,9 @@ Use desktop icon to launch LinuxCNC pre-configured with all the settings for our
 
 Load your G-code file using **File > Open**.
 
-Once loaded, use the mouse to fly the camera around orient the screen in a way that makes sense to you. You can also use the X/Y/Z view buttons to snap to standard views.
+Once loaded, use the mouse to fly the camera around and orient the screen in a way that makes sense to you. You can also use the X/Y/Z view buttons to snap to standard views.
 
-The red dotted lines indicate the work envelope of the machine.
-
-_[TODO: how to move toolpaths to arbitrary locations in the work envelope?]_
+Note the cube marked by the red dotted lines. This indicates the work envelope of the machine, and no toolpaths or movements are allowed outside of this box (they will be stopped by "soft" limits).
   
 <br>
   
