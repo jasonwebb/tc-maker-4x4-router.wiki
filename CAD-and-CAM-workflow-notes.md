@@ -74,10 +74,11 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 
 ### Tips
 1. [Tabs](https://www.youtube.com/watch?v=zf0KCzjNj_o) are your friend! Use them whenever you can to prevent loose parts from flying across the room or worse, damaging the machine.
-2. Don't get too ambitious with speeds, feeds and cut depths. This is not a production-quality machine, so don't push it like one.
-3. Keep the depth of each pass no larger than 1/2 the diameter of the end mill. For example, when using a 1/4" diameter end mill, make each pass 1/8" deep or less.
-4. Ramping into cuts can significantly reduce stress on the tool and prolong it's life.
-5. Take note of where the origin is being placed. This is where you will move the spindle to when its time to run your job.
+2. Don't get too ambitious with speeds, feeds and cut depths. This is not a production-quality machine, so don't push it like one!
+3. Use a conservative feedrate to start with, because you can actually increase or decrease it on the fly when running the machine (up to 200%).
+4. Keep the **step down**, or depth of each pass, no larger than 1/2 the diameter of the end mill. For example, when using a 1/4" diameter end mill, make each pass 1/8" deep or less. Smaller step down means less material to cut per pass, so you can push the feedrate up, possibly reducing overall cutting time.
+5. Ramping into cuts can significantly reduce stress on the tool and prolong it's life.
+6. Take note of where the origin is being placed. This is where you will move the spindle to when its time to run your job.
 
 ### Speeds and feeds
 _[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
@@ -89,8 +90,8 @@ _[TODO: what kinds of generalized tips can we give newbies about how fast the ma
 
 When the feedrate and speed aren't balanced correctly, all sorts of unpleasant (and costly) things can happen, including:
 * End mills breaking (too much feedrate, too little speed).
-* End mills softening due to excess heat, causing dulling (too much speed, not enough feedrate).
-* Materials burning, melting, or even catching fire due to friction.
+* End mills softening due to excess heat, causing dulling and breaking (too much speed, too slow feedrate).
+* Materials burning, melting, or even catching fire due to friction (too much speed, and/or too slow feedrate).
 
 What makes this topic so hard to teach is that every machine is different, with it's own combination of end mills, spindle, linear motion system and more. The best we can do is mindfully experiment with scrap material, then **record and share** what works for us on this particular machine. 
 
@@ -100,7 +101,7 @@ If you'd like to learn more about this topic it is recommended that you become f
 
 #### Known speeds and feed for materials  
 <p align="center">
-<em>When you have some success with a material please contact me (Jason Webb) and let me know what feedrate and speed you used so I can share it here!</em>
+  <em>When you have some success with a material please contact me (Jason Webb) and let me know what feedrate and speed you used so I can share it here!</em>
 </p>
 
 <table>
