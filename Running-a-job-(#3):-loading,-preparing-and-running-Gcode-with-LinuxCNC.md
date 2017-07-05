@@ -54,7 +54,12 @@ Before the machine can understand where you want it to move to, it needs to firs
 
 Although we have the ability to home all axes at once, I recommend homing each axis individually so that you can carefully watch the movement of each axis from start to finish at your own pace.
 
-Start with Z axis to make sure spindle is up and out of the way of any clamps and workpieces._
+Follow this process for each axis, starting with the **Z axis**:
+
+* In the **Machine control (F3)** tab on the left, make sure that the axis you want to home is selected
+* Click the **Home** button
+
+You can hit the Emergency Stop button at any time during the homing process if you needed.
   
   <br>
   
