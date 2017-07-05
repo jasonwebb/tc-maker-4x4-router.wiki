@@ -10,8 +10,6 @@ A TinyG or grbl-based board with external high-power drivers would allow for a m
 
 By handling all trajectory planning on a dedicated board we can eliminate the old-school parallel port and 5i25 and 7i76 boards and instead control the machine over USB and/or the internet using much more ubiquitous hardware, such as a web-connected laptop or Raspberry Pi.
 
-Right now I'm thinking of the following setup:
-
 Follow [this issue](https://github.com/jasonwebb/tc-maker-4x4-router/issues/40) for the status of this upgrade.
   
 <br>
