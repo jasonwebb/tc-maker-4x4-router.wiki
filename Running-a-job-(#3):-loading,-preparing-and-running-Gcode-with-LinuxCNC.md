@@ -3,7 +3,7 @@ _Quick links:_
 2. [Load and view your G-code](#2-load-and-view-your-g-code)
 3. [Unlock and enable the machine](#3-unlock-and-enable-the-machine)
 4. [Home all axes](#4-home-all-axes)
-5. [Jog machine to workpiece](#5-jog-machine-to-workpiece)
+5. [Jog machine to desired origin on workpiece](#5-jog-machine-to-desired-origin-on-workpiece)
 6. [Align machine coordinates to workpiece](#6-align-machine-coordinates-to-workpiece)
 7. [Jog the machine around your job to check travel](#7-jog-the-machine-around-your-job-to-check-travel)
 8. [Run your job in the air to check travel](#8-run-your-job-in-the-air-to-check-travel)
@@ -60,10 +60,14 @@ Start with Z axis to make sure spindle is up and out of the way of any clamps an
   
   <br>
   
-## 5. Jog machine to workpiece
+## 5. Jog machine to desired origin on workpiece
 
-* _Use the keyboard arrow keys to move the spindle to wherever you want the origin to be on your workpiece. Left/right for X axis, up/down for Y axis. Don't mess with Z just yet._
-* _If the machine is running too fast or too slow for you, check the movement increment in LinuxCNC. Be careful not to go too fast though!_
+Use the keyboard arrow keys to move the spindle to wherever you want the origin to be on your workpiece.
+  * Move the **X axis** with left/right arrow keys.
+  * Move the **Y axis** with up/down arrow keys.
+  * Leave the **Z axis** all the way up for now.
+
+If the machine is running too fast or too slow for you, check the movement increment in LinuxCNC. Be careful not to go too fast though!
   
 <br>
   
