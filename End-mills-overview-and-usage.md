@@ -41,3 +41,11 @@ In general, stick with flat profile end mills in order to cut all the way throug
 * Look into PCB isolation / micromachining bits
 * Flat nose probably preferable to ball nose.
 * Flutes probably don't matter as much.
+  
+<br>
+  
+## Where to buy
+* McMaster
+* ToolsToday
+* Carbide3D
+* Inventables
