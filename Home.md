@@ -6,7 +6,8 @@
 | **Height** (Z) | _Needs to be tested and verified._ |
 | **[Spindle rating](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#spindle)** | 2.2 kW |
 | **[Max spindle speed](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system#spindle)** | 24,000 RPM |
-| **Max travel speed** (non-cutting) | _Impossible to know, but would be good to publicly record a "known safe" travel speed for rapids to avoid mishaps due to assumptions._ |
+| **Collet size** | ER20 |
+| **Max feedrate** (non-cutting) | _Impossible to know, but would be good to publicly record a "known safe" travel speed for rapids to avoid mishaps due to assumptions._ |
 | **Host software** | _For LinuxCNC workflow_ <br>[LinuxCNC 2.7.8 running on Debian 7.9](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Using-LinuxCNC) |
 | **Electronic platforms** | _For LinuxCNC workflow_ <br>MESA [5i25](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)#mesa-5i25---fpga-pci-card) + [7i76](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)#mesa-7i76---stepdir-and-io-daughtercard), with [HobbyCNC Chopper Driver (rev1)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)#stepper-motor-driver-board)|
 | **[Stepper motors](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electromechanical#stepper-motors)** | Bipolar NEMA 23s with 425 oz-in of torque |
@@ -38,6 +39,7 @@
 | Section | Topics covered |
 |:---     |:---            |
 | [CAD/CAM workflow notes](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/CAD-and-CAM-workflow-notes) | General information about CAD and CAM packages, with important specific notes on speeds and feeds and preparing designs for LinuxCNC |
+| [End mills overview and usage](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/end-mills-overview-and-usage) | High-level overview of end mill characteristics, with recommendations for which end mills to use for different materials and strategies. |
 | [Running a job (#1): machine setup and checks](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%231):-machine-setup-and-checks) | How to make sure the machine is ready to use. Includes basic preventative maintenance and making sure that the mobile control station is all connected and powered up. |
 | [Running a job (#2): securing workpieces to the spoilboard](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%232):-securing-workpieces-to-the-spoilboard) | Methods for properly (and improperly) attaching workpieces to the spoilboard. |
 | [Running a job (#3): loading, preparing and running Gcode with LinuxCNC](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Running-a-job-(%233):-loading,-preparing-and-running-Gcode-with-LinuxCNC) | How to operate the host machine software in order to interact with the machine. Manual positioning using jogging, loading and running G-code, and more. |
