@@ -11,8 +11,6 @@ _Quick links:_
   
 <br>
   
-_[TODO: create overview of end mills in general, with specific recommendations for our spindle.]_
-
 ## Overview of end mill characteristics
 _[TODO: figure out a way to organize this info in an easy-to-read way.]_
 
