@@ -18,7 +18,7 @@ _[TODO: figure out a way to organize this info in an easy-to-read way.]_
 
 * **Flutes** = single, 2, 3 and more
 * **Flute type** = straight, spiral and O
-* **Profile** = flat, ball, bull, tapered, V
+* **Nose profile** = flat, ball, bull, tapered, V
 * **Cutting length** = the usable length of the tool, excluding shank
 * **Cutting diameter** = 1/8" to 1/2" is common for this size of machine, but can be much smaller or a little bit larger.
 * **Shank diameter** must fit into an ER20 collets, of which we have several, or you can order your own.
@@ -36,7 +36,7 @@ In general, stick with **flat nose** end mills in order to cut all the way throu
   <td valign="top"><strong>Recommendation(s)</strong></td>
   <td>
    <ul>
-    <li>1/2" or 1/4" flat nose, 2-flute (spiral). See notes about direction.</li>
+    <li>1/2" or 1/4", flat nose, 2-flute (spiral). See notes about direction.</li>
    </ul>
    <p><em>Might also be able to use conventional hand router bits, otherwise known as single or 2 flute (straight), flat nose.</em></p></td>
  </tr>
@@ -56,7 +56,9 @@ In general, stick with **flat nose** end mills in order to cut all the way throu
 
   <strong><u>Composition</u></strong>
   <ul>
-    <li>Use carbide end mills. Avoid HSS, and save yourself money by not springing for exotic coatings.</li>
+    <li>Use carbide end mills.</li>
+    <li>Avoid HSS.</li>
+    <li>Save yourself money by not springing for exotic coatings.</li>
   </ul></td>
  </tr>
 </table>
@@ -88,7 +90,7 @@ In general, stick with **flat nose** end mills in order to cut all the way throu
 <br>
   
 ## For 3D milling
-In general, stick with **ball nose** end mills.
+<p>In general, stick with **ball nose** end mills.</p>
 
 <table>
  <tr>
