@@ -90,7 +90,7 @@ In general, stick with **flat nose** end mills in order to cut all the way throu
 <br>
   
 ## For 3D milling
-<p>In general, stick with **ball nose** end mills.</p>
+In general, stick with **ball nose** end mills.
 
 <table>
  <tr>
