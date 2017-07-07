@@ -14,7 +14,7 @@
 
 * **Max travel** = ???
 * **Endstops** = min and max
-* **Leadscrew** = 1/2" x ??? ACME, ??? starts
+* **Leadscrew** = 1/2" x 8 TPI ACME, 8 starts
 
 ### Known issues
 * Gantry end assemblies (painted blue) are made of MDF and show significant signs of wear.
@@ -28,7 +28,7 @@
 
 * **Max travel** = ???
 * **Endstops** = min and max on both sides
-* **Leadscrew** = 1/2" x ??? ACME, ??? starts
+* **Leadscrew** = 1/2" x 8 TPI ACME, 8 starts
 
 ### Known issues
 * Y axis has a tendency to bind, especially towards to maximum extremity. This seems to be due to the two gantry ends moving very slightly out of sync, but the cause (and solution) is not fully understood yet.
@@ -40,7 +40,7 @@
 
 * **Max travel** = ???
 * **Endstops** = min only
-* **Leadscrew** = 1/2" x ??? ACME, ??? starts
+* **Leadscrew** = 1/2" x 8 TPI ACME, 8 starts
 
 ### Known issues
 * Z axis structure is mostly made of painted MDF and will likely exhibit same symptoms of wear as seen on the X axis gantry end assemblies. It does not appear to be as bad yet, but should be monitored.
