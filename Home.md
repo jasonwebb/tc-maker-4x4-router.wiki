@@ -15,9 +15,7 @@
   
 <br>
   
-## Overview of wiki sections
-
-### Fundamentals
+## Core systems
 
 | Section | Topics covered |
 |:---     |:---            |
@@ -25,16 +23,20 @@
 | [Mechanical](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mechanical) | Kinematics system, leadscrews, spoilboard, gantry and more. |
 | [Spindle, VFD, and coolant system](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Spindle,-VFD,-and-coolant-system) | Spindle specifications, VFD information, coolant pump, tubing, wiring, and more. |
 | [Future upgrades](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Wishlist-and-future-upgrades) | Planned and proposed upgrades for the machine. |
-
-### Specific to LinuxCNC workflow
+  
+<br>
+  
+## Systems specific to LinuxCNC workflow
 
 | Section | Topics covered |
 |:---     |:---            |
 | [Electronic control system (LinuxCNC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Electronic-control-system-(LinuxCNC)) | Controller board, breakout board(s), and HobbyCNC stepper motor driver |
 | [Host machine (PC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Host-machine-(PC)) | Login information, PC hardware specifications, operating system and introduction to host software. |
 | [Mobile control station (LinuxCNC)](https://github.com/jasonwebb/tc-maker-4x4-router/wiki/Mobile-control-station-(LinuxCNC)) | Wooden box being built to securely house all of the "brains" (and some of the "guts") of the CNC, including the PC, driver boards, coolant pump (and reservoir). |
-
-### Running a job 
+  
+<br>
+  
+## Using the machine
 
 | Section | Topics covered |
 |:---     |:---            |
