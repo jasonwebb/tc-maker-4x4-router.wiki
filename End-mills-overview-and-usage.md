@@ -1,3 +1,16 @@
+_Quick links:_
+* [Overview of end mill characteristics](#overview-of-end-mill-characteristics)
+* [For 2D routing](#for-2d-routing)
+  * [Plywood](#plywood)
+  * [Hardwood](#hardwood)
+  * [Plastics](#plastics)
+  * [Foams](#foams)
+* [For 3D milling](#for-3d-milling)
+* [For detailing and engraving](#for-detailing-and-engraving)
+* [Where to buy](#where-to-buy)
+  
+<br>
+  
 _[TODO: create overview of end mills in general, with specific recommendations for our spindle.]_
 
 ## Overview of end mill characteristics
