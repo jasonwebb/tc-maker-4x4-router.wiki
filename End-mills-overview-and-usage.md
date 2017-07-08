@@ -12,11 +12,10 @@ _Quick links:_
 <br>
   
 ## Overview of end mill characteristics
-_[TODO: figure out a way to organize this info in an easy-to-read way.]_
 
 * **Flutes** = single, 2, 3 and more
 * **Flute type** = straight, spiral and O
-* **Nose profile** = flat, ball, bull, tapered, V
+* **Nose profile** = flat, ball, bull, tapered/conical, V
 * **Cutting length** = the usable length of the tool, excluding shank
 * **Cutting diameter** = 1/8" to 1/2" is common for this size of machine, but can be much smaller or a little bit larger.
 * **Shank diameter** must fit into an ER20 collets, of which we have several, or you can order your own.
