@@ -79,6 +79,7 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 4. Keep the **step down**, or depth of each pass, no larger than 1/2 the diameter of the end mill. For example, when using a 1/4" diameter end mill, make each pass 1/8" deep or less. Smaller step down means less material to cut per pass, so you can push the feedrate up, possibly reducing overall cutting time.
 5. Ramping into cuts can significantly reduce stress on the tool and prolong it's life.
 6. Take note of where the origin is being placed. This is where you will move the spindle to when its time to run your job.
+7. Accurately measure the real thickness of your workpiece (stock) using calipers at multiple places. Help preserve our spoilboard!
 
 ### Speeds and feeds
 <a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"><img align="right" width="350" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"></a>The topic of speeds and feeds is one that makes CNC work more difficult to jump into than other digital fabrication technologies like 3D printing or laser cutting. Nonetheless, understanding the fundamental principles at work is essential to your success in using the machine with a minimal amount of frustration. Firstly, some definitions:
