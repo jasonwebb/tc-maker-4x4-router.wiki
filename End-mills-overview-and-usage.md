@@ -32,15 +32,20 @@ In general, stick with **flat nose** end mills in order to cut all the way throu
  <tr>
   <td valign="top"><strong>Recommendation(s)</strong></td>
   <td>
+   <em>For cleaner, slower cuts:</em>
    <ul>
     <li>1/2" or 1/4", flat nose, 2-flute (spiral). See notes about direction.</li>
    </ul>
-   <p><em>Might also be able to use conventional hand router bits, otherwise known as single or 2 flute (straight), flat nose.</em></p></td>
+
+   <div><em>For rougher, faster cuts:</em>
+   <ul>
+    <li>1/2" or 1/4", flat nose, single or 2-flute, straight flute. Otherwise known as conventional router bits.</li>
+   </ul></div></td>
  </tr>
  <tr>
   <td valign="top"><strong>Notes</strong></td>
   <td>
-   <p>Plywoods can be surprisingly tough on end mills due to resins. MDF in particular is very rough on end mills, as the fine dust can function as gritty abrasive.</p>
+   <p>Plywoods can be surprisingly tough on end mills due to the resins used. MDF in particular is very rough on end mills, as the fine dust can function as gritty abrasive.</p>
    <p>Use something that is cheap enough that you won't be frustrated by dulling, but good enough quality that things aren't harder than they have to be.</p>
 
   <strong><u>Direction</u></strong>
