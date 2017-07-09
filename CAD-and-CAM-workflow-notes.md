@@ -81,9 +81,7 @@ However TC Maker is not a production environment, so we don't need to as obsesse
 6. Take note of where the origin is being placed. This is where you will move the spindle to when its time to run your job.
 
 ### Speeds and feeds
-_[TODO: what kinds of generalized tips can we give newbies about how fast the machine can cut common materials? Any ballpark figures for speeds and feeds?]_
-
-<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"><img align="right" width="350" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"></a>The topic of speeds and feeds is one of the things that makes CNC work more difficult to jump into than other digital fabrication technologies like 3D printing or laser cutting. Nonetheless, understanding the fundamental principles at work are essential to your success in using the machine with a minimal amount of frustration. Firstly, some definitions:
+<a href="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"><img align="right" width="350" src="https://raw.githubusercontent.com/jasonwebb/tc-maker-4x4-router/master/media/guides/CNC%20Cookbook%20-%20Speeds%20and%20feeds%20sweet%20spots.jpg"></a>The topic of speeds and feeds is one that makes CNC work more difficult to jump into than other digital fabrication technologies like 3D printing or laser cutting. Nonetheless, understanding the fundamental principles at work is essential to your success in using the machine with a minimal amount of frustration. Firstly, some definitions:
 
 * **Feedrate** is the linear movement speed of the machine, measured in _inches per minute_ (IPM)
 * **Speed** is the rotational speed of the spindle, measured in _rotations per minute_ (RPM)
