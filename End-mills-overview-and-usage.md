@@ -67,6 +67,11 @@ In general, stick with **flat nose** end mills in order to cut all the way throu
 
 ### Hardwoods
 
+_Anybody have some experience and tips for hardwoods?_
+
+* _Hardwood seems like it may be easier than plywood, since it doesn't have resins._
+* _Conventional router bits (1/2 flute, straight profile, flat nose) might be best._
+
 ### Plastics
 
 <table>
@@ -88,6 +93,8 @@ In general, stick with **flat nose** end mills in order to cut all the way throu
 
 ### Foams
 
+* _Low density foams like pink/blue insulation foam are super forgiving. What bits **wouldn't** work??_
+* _Higher density and specialty foams like RenShape are still very forgiving, but may benefit from slightly more tuned speeds and feeds. Refer to manufacturer recommendations._
   
 <br>
   
