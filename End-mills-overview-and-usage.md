@@ -11,6 +11,11 @@ _Quick links:_
   
 <br>
   
+## How to mount an end mill on the spindle
+_[TODO]_
+  
+<br>
+  
 ## Overview of end mill characteristics
 
 * **Flutes** = single, 2, 3 and more
@@ -18,7 +23,7 @@ _Quick links:_
 * **Nose profile** = flat, ball, bull, tapered/conical, V
 * **Cutting length** = the usable length of the tool, excluding shank
 * **Cutting diameter** = 1/8" to 1/2" is common for this size of machine, but can be much smaller or a little bit larger.
-* **Shank diameter** must fit into an ER20 collets, of which we have several, or you can order your own.
+* **Shank diameter** must fit into an ER20 collets. Maximum of 1/2".
 * **Direction** = up, down, and compression cut
 * **Composition** = HSS, carbide, exotic coatings
   
