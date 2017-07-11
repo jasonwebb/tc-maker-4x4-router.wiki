@@ -22,10 +22,7 @@ This machine is very hacky and temperamental, so you can never really be sure th
     * If any look to be unusually worn down, visibly broken or spinning freely, contact the CNC or Wood Shop manager and let them know. It may not necessitate stopping your job completely, but do make sure to test the movement of the machine by jogging.
   
 <br>
-  
-  
-<br>
-  
+   
 ## Mobile control station and electronics
 1. Check that all **stepper motors** cables are firmly plugged in to the appropriate connectors on the interconnect panel.
 2. Check that all **endstops** cables are fully plugged in to the appropriate connectors on interconnect panel.
