@@ -1,6 +1,6 @@
 <p align="center">
   <em>Quick links</em><br>
-  <a href="#mechanical">Mechanical</a> - <a href="#spindle-setup">Spindle setup</a> - <a href="#mobile-control-station-and-electronics">Mobile control station and electronics</a>
+  <a href="#mechanical">Mechanical</a> - <a href="#mobile-control-station-and-electronics">Mobile control station and electronics</a>
 </p>
 
 Before working on the computer and software side of things, or even securing your workpiece to the spoilboard, let's first make sure that the machine is in good condition and that all the electronics are still working as intended. 
@@ -23,8 +23,6 @@ This machine is very hacky and temperamental, so you can never really be sure th
   
 <br>
   
-## Spindle setup
-_[TODO: how to install a different end mill and collet]_
   
 <br>
   
