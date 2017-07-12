@@ -118,6 +118,10 @@ In the near future we will have a more precise automatic Z height probe, but for
   
 ## 10. Put on personal protective equipment
 
+> **EXTREMELY IMPORTANT!** End mills can break easily and be thrown long distances at high speeds. Protect yourself!
+
+* _Safety glasses_
+* _Hearing protection_
   
 <br>
   
