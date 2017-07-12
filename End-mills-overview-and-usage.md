@@ -22,7 +22,7 @@ _[TODO]_
 * **Flute type** = straight, spiral and O
 * **Nose profile** = flat, ball, bull, tapered/conical, V
 * **Cutting length** = the usable length of the tool, excluding shank
-* **Cutting diameter** = 1/8" to 1/2" is common for this size of machine, but can be much smaller or a little bit larger.
+* **Mill diameter** = 1/8" to 1/2" is common for this size of machine, but can be much smaller or a little bit larger.
 * **Shank diameter** must fit into an ER20 collets. Maximum of 1/2".
 * **Direction** = up, down, and compression cut
 * **Composition** = HSS, carbide, exotic coatings
