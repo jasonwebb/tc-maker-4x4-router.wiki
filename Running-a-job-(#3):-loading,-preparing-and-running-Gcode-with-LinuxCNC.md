@@ -8,8 +8,9 @@ _Quick links:_
 7. [Jog the machine around your job to check travel](#7-jog-the-machine-around-your-job-to-check-travel)
 8. [Run your job in the air to check travel](#8-run-your-job-in-the-air-to-check-travel)
 9. [Touch off Z axis to top of workpiece](#9-touch-off-z-axis-to-top-of-workpiece)
-10. [Run your job](#10-run-your-job)
-11. [Monitoring, pausing and stopping your job](#11-monitoring-pausing-and-stopping-your-job)
+10. [Put on personal protective equipment](#10-put-on-personal-protective-equipment)
+11. [Run your job](#11-run-your-job)
+12. [Monitoring, pausing and stopping your job](#12-monitoring-pausing-and-stopping-your-job)
   
 <br>
   
@@ -115,7 +116,12 @@ In the near future we will have a more precise automatic Z height probe, but for
   
 <br>
   
-## 10. Run your job
+## 10. Put on personal protective equipment
+
+  
+<br>
+  
+## 11. Run your job
 
 > **IMPORTANT!** Put on safety glasses and hearing protection before running your job!
 
@@ -129,4 +135,4 @@ The spindle should spin up right away, then the machine will follow all of the t
   
 <br>
   
-## 11. Monitoring, pausing and stopping your job
+## 12. Monitoring, pausing and stopping your job
