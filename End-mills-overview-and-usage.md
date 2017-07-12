@@ -140,8 +140,9 @@ In general, stick with **ball nose** end mills.
 <br>
   
 ## Where to buy
-* McMaster
-* ToolsToday
-* Carbide3D
-* Inventables
-* Amazon
+* [McMaster-Carr](https://www.mcmaster.com/) = moderate selection of high quality, moderately priced end mills
+* [ToolsToday](https://www.toolstoday.com/) = large selection of good quality, reasonably priced end mills
+* [Discount-Tools](http://www.discount-tools.com/endmills1.htm) = large selection of varying quality, low-priced end mills. Good deals, but can be hard to locate appropriate end mills across multiple sections.
+* [Carbide3D](https://shop.carbide3d.com/collections/cutters) = small selection of high quality, low and high-priced end mills. Focused on delivering fewer, but well-researched options for amateur/DIY users.
+* [Inventables](https://www.inventables.com/categories/carving-bits/carving-bits-pcb-bits) = same idea as Carbide3D.
+* Amazon = large selection of pretty much every level of quality and price. Can be hard to find what you need, but good deals are out there. Looks for end mills with lots of ratings/reviews!
