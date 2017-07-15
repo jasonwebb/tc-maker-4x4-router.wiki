@@ -13,14 +13,16 @@ _Quick links:_
   
 ## Overview of end mill characteristics
 
-* **Flutes** = single, 2, 3 and more
-* **Flute type** = straight, spiral and O
-* **Nose profile** = flat, ball, bull, tapered/conical, V
-* **Cutting length** = the usable length of the tool, excluding shank
-* **Mill diameter** = 1/8" to 1/2" is common for this size of machine, but can be much smaller or a little bit larger.
-* **Shank diameter** must fit into an ER20 collets. Maximum of 1/2".
-* **Direction** = up, down, and compression cut
-* **Composition** = HSS, carbide, exotic coatings
+| Characteristic | Options |
+|:---            |:---     |
+| Flutes | Single, 2, 3 and more |
+| Flute type | Straight, spiral and O |
+| Nose profile | Flat, ball, bull, tapered/conical, V |
+| Cutting length | The usable length of the tool, excluding shank. |
+| Mill diameter | 1/8" to 1/2" is common for this size of machine, but can be much smaller or a little bit larger. |
+| Shank diameter | Varies quite a bit, but limited by spindle collet. Our spindle has an ER20 collet, with a maximum shank diameter of 1/2" |
+| Direction | Up, down, and compression cut |
+| Composition | HSS, carbide, exotic coatings |
   
 <br>
   
