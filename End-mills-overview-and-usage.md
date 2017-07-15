@@ -11,11 +11,6 @@ _Quick links:_
   
 <br>
   
-## How to mount an end mill on the spindle
-_[TODO]_
-  
-<br>
-  
 ## Overview of end mill characteristics
 
 * **Flutes** = single, 2, 3 and more
