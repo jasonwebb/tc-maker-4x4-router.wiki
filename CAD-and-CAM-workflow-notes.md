@@ -120,8 +120,8 @@ If you'd like to learn more about this topic it is recommended that you become f
     </tr>
     <tr>
      <td>Plywood</td>
-     <td></td>
-     <td></td>
+     <td>80-120</td>
+     <td>20k</td>
     </tr>
     <tr>
      <td>MDF</td>
