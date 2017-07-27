@@ -68,7 +68,7 @@ Use the keyboard arrow keys to move the spindle to wherever you want the origin 
   * Move the **Y axis** with up/down arrow keys.
   * Leave the **Z axis** all the way up for now.
 
-If the machine is running too fast or too slow for you, check the movement increment in LinuxCNC. 
+If the machine is running too fast or too slow for you, check the movement increment in LinuxCNC or adjust the **Jog Speed** slider on the left side of the screen.
   
 <br>
   
