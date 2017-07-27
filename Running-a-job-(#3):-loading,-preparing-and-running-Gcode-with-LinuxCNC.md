@@ -53,9 +53,9 @@ Note the cube marked by the red dotted lines. This indicates the work envelope o
 
 Before the machine can understand how to move where you want it to, it needs to first understand where it is. We do this with a process called **homing**, which involves slowly moving each axis until it hits it's respective minimum endstop, at which point the machine knows for sure that the axis is at the 0 position.
 
-You can home each axis individually using the __Home axes > [Axis name]__ options under the __???__ menu. It is recommended that you start with the Z axis to get the spindle out of the way of any clamps.
+You can home each axis individually using the __Homing > [Axis name]__ options under the __Machine__ menu. It is recommended that you start with the Z axis to get the spindle out of the way of any clamps.
 
-Alternatively you can home all axes using the __Home axes > Home all axes__ option, which will automatically home each axis individually starting with the Z axis.
+Alternatively you can home all axes using the __Homing > Home all__ option, which will automatically home each axis individually starting with the Z axis.
 
 To abort the homing process at any time, either turn off __Machine Power__, or activate the __Emergency Stop__ button.
   
