@@ -43,9 +43,13 @@ Note the cube marked by the red dotted lines. This indicates the work envelope o
   
 ## 3. Unlock and enable the machine
 
-* _For safety reasons the machine is locked until you manually enable it._
-* _Click the red **X** button to disable Emergency Stop (or hit F1), which should enable other buttons on the toolbar._
-* _One of these buttons is the Machine Power button directly next to the Emergency Stop button. Click it or hit F2 to power up the system. You may notice the machine jump slightly and start to hum - that means its alive!_
+The machine is locked by default until you manually enable it.
+
+First click the **Emergency Stop** button (red X), which should enable other buttons on the toolbar.
+
+One of these buttons is the **Machine Power** button directly next to the Emergency Stop button. Click it to enable the system and establish a connection to the machine itself. 
+
+You may notice the machine jump slightly and start to hum - that means its alive!
   
 <br>
   
