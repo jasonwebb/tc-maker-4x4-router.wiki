@@ -51,16 +51,13 @@ Note the cube marked by the red dotted lines. This indicates the work envelope o
   
 ## 4. Home all axes
 
-Before the machine can understand where you want it to move to, it needs to first understand where it is. We do this with a process called **homing**, which involves slowly moving each axis until it hits it's respective minimum endstop, at which point the machine knows for sure that the axis is at the 0 position.
+Before the machine can understand how to move where you want it to, it needs to first understand where it is. We do this with a process called **homing**, which involves slowly moving each axis until it hits it's respective minimum endstop, at which point the machine knows for sure that the axis is at the 0 position.
 
-Although we have the ability to home all axes at once, I recommend homing each axis individually so that you can carefully watch the movement of each axis from start to finish at your own pace.
+You can home each axis individually using the __Home axes > [Axis name]__ options under the __???__ menu. It is recommended that you start with the Z axis to get the spindle out of the way of any clamps.
 
-Follow this process for each axis, starting with the **Z axis**:
+Alternatively you can home all axes using the __Home axes > Home all axes__ option, which will automatically home each axis individually starting with the Z axis.
 
-* In the **Machine control (F3)** tab on the left, make sure that the axis you want to home is selected
-* Click the **Home** button
-
-You can hit the Emergency Stop button at any time during the homing process if you needed.
+To abort the homing process at any time, either turn off __Machine Power__, or activate the __Emergency Stop__ button.
   
   <br>
   
@@ -71,7 +68,7 @@ Use the keyboard arrow keys to move the spindle to wherever you want the origin 
   * Move the **Y axis** with up/down arrow keys.
   * Leave the **Z axis** all the way up for now.
 
-If the machine is running too fast or too slow for you, check the movement increment in LinuxCNC. Be careful not to go too fast though!
+If the machine is running too fast or too slow for you, check the movement increment in LinuxCNC. 
   
 <br>
   
@@ -83,14 +80,17 @@ To tell the machine that we want it to consider the current position to be the n
 
 * In the **Machine control (F3)** tab on the left, make sure that the **X axis** is selected
 * Click the "Touch off" button. 
-* Hit OK on the dialog box that pops up, and you should see the screen on the right update to shift the machine's coordinate system (in red) to line up with your job. 
-* Repeat this process for the Y axis, but leave the Z axis alone for now.
+* In the dialog box that pops up make sure that the value is "0", then click OK.
+* The screen on the right should update and move your toolpaths to the current position of the spindle along the axis you selected.
+* Repeat this process for the **Y axis**, but leave the Z axis alone for now.
   
 <br>
   
 ## 7. Jog the machine around your job to check travel
 
-With the Z axis still all the way up, use the keyboard arrow keys to carefully jog the machine all the way around your toolpath, checking to make sure that the movement is smooth and even and that there is no risk of the end mill, collet or dust shoe running into any clamps once they are lowered.
+With the Z axis still all the way up, use the keyboard arrow keys to carefully jog the machine all the way around your toolpath, checking to make sure that the movement is smooth and even and that there is no risk of the end mill, collet or dust shoe running into any clamps once they are lowered. Adjust the placement of any clamps that are in the way.
+
+You can use the __page up/down__ keyboard keys to move the Z axis up and down if you want to see where the various spindle parts at different stages of the job.
   
 <br>
   
@@ -108,6 +108,8 @@ Hit the "Play" button to run your job, and get ready to hit the "Stop" button at
 
 > **NOTE:** In order to preserve the spoilboard and extend it's life as long as possible, this step is critical to get right! If you measured your workpiece thickness accurately enough during your CAM setup, the spindle should not even touch the spoilboard (or just make very, very shallow indentations in it) when cutting all the way through.
 
+> Consider using another piece of material between the spoilboard and your workpiece so that the machine's spoilboard does not take any damage at all.
+
 If running your job in the air looked good, you can now align the Z axis to your workpiece by using the keyboard page up/down keys. Use a relatively large movement increment when you're far away from the workpiece, then use a much smaller increment (like 0.1in) when you are getting close.
 
 If you need to get it really accurate, try putting a piece of paper on the workpiece and moving the Z axis downward until you can just barely move the paper between the end mill and spoilboard.
@@ -118,10 +120,9 @@ In the near future we will have a more precise automatic Z height probe, but for
   
 ## 10. Put on personal protective equipment
 
-> **EXTREMELY IMPORTANT!** End mills can break easily and be thrown long distances at high speeds. Protect yourself!
+**EXTREMELY IMPORTANT!** End mills can break and be thrown long distances at high speeds. Protect yourself with safety glasses!
 
-* _Safety glasses_
-* _Hearing protection_
+**ALSO MUY IMPORTANTE!** The machine tends to produce a constant, very loud, relatively high-pitch tone when cutting through material, which can fatigue the ears over long periods of work. Use ear muffs and take breaks to give your ear drums some rest!
   
 <br>
   
@@ -140,3 +141,12 @@ The spindle should spin up right away, then the machine will follow all of the t
 <br>
   
 ## 12. Monitoring, pausing and stopping your job
+
+Once the job has started running you have a number of options for stopping it depending on why you want to stop.
+
+If you want to stop the machine to check it's progress or because you don't like the toolpath for some reason ...
+* Use the **Pause** button to stop all axis movement and keep the spindle spinning, without forgetting our place in the G-code file. Use this when you just want to adjust a clamp or take a close look at something you just cut. Hit the Play button again to resume cutting.
+* Use the **Stop** button to stop all axis and spindle movement, forgetting our place in the G-code file. Use this when the toolpath is definitely not what you want and you just want to start over completely.
+
+If there is some sort of catastrophic and/or imminent failure, like the workpiece coming loose, axis movement jamming, workpiece catching fire, etc. ...
+* Use the **Machine Power** or **Emergency Stop** button to completely turn off the machine and sever the connection with the computer. This will stop all axis and spindle movement, and may require the machine to be re-homed.
